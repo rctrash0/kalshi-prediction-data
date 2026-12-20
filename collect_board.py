@@ -9,7 +9,7 @@ NWS_HEADERS = {"User-Agent": NWS_UA, "Accept": "application/geo+json"}
 
 STATIONS = {
     "KMDW": {"series": "KXHIGHCHI", "lat": 41.7868, "lon": -87.7522},
-    "KAUS": {"series": "KXHIGHCS",  "lat": 30.1945, "lon": -97.6699},  # verify exact series ticker
+    "KAUS": {"series": "KXHIGHAUS",  "lat": 30.1945, "lon": -97.6699},  # verify exact series ticker
     "KNYC": {"series": "KXHIGHNY",  "lat": 40.7789, "lon": -73.9692},
 }
 
