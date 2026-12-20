@@ -1,0 +1,39 @@
+name: Collect Kalshi Weather Board
+
+on:
+  schedule:
+    # 12:30 UTC = 7:30 AM EST (adjust to 11:30 UTC during EDT if needed)
+    - cron: "30 12 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Collect NWS & Kalshi snapshot
+        env:
+          NWS_USER_AGENT: "kalshi-paper-audit/1.0 (github-actions)"
+        run: python collect_board.py
+
+      - name: Upload board snapshot artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: kalshi-board-snapshot
+          path: board_snapshot.json
+          retention-days: 14
