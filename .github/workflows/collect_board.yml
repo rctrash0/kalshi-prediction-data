@@ -37,6 +37,7 @@ jobs:
           name: kalshi-board-snapshot
           path: board_snapshot.json
           retention-days: 14
+
    - name: Commit snapshot for Claude
      run: |
        mkdir -p data
