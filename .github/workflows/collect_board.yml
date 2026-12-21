@@ -2,8 +2,8 @@ name: Collect Kalshi Weather Board
 
 on:
   schedule:
-    # 12:30 UTC = 7:30 AM EST (adjust to 11:30 UTC during EDT if needed)
-    - cron: "30 12 * * *"
+    # 12:00 UTC = 7:00 AM EST (adjust to 11:30 UTC during EDT if needed)
+    - cron: "0 12 * * *"
   workflow_dispatch: {}
 
 permissions:
