@@ -164,7 +164,10 @@ def main():
         "KMDW": fetch_latest_cli("MDW"),
         "KNYC": fetch_latest_cli("NYC"),
     }
-    with open("board_snapshot.json", "w") as f:
+    from pathlib import Path
+
+    Path("data").mkdir(parents=True, exist_ok=True)
+    with open("data/board_snapshot.json", "w") as f:
         json.dump(payload, f, indent=2)
 
 if __name__ == "__main__":
