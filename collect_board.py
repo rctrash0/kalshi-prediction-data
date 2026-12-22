@@ -159,16 +159,13 @@ def main():
             "weather": fetch_nws(code, cfg["lat"], cfg["lon"]),
             "markets": fetch_kalshi_series(cfg["series"]),
         }
+    payload["cli_reports"] = {
+        "KAUS": fetch_latest_cli("AUS"),
+        "KMDW": fetch_latest_cli("MDW"),
+        "KNYC": fetch_latest_cli("NYC"),
+    }
     with open("board_snapshot.json", "w") as f:
         json.dump(payload, f, indent=2)
 
 if __name__ == "__main__":
     main()
-    
-    cli_reports = {
-    "KAUS": fetch_latest_cli("AUS"),
-    "KMDW": fetch_latest_cli("MDW"),
-    "KNYC": fetch_latest_cli("NYC"),
-}
-
-snapshot["cli_reports"] = cli_reports
