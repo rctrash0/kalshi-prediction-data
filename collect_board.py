@@ -164,3 +164,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
+    cli_reports = {
+    "KAUS": fetch_latest_cli("AUS"),
+    "KMDW": fetch_latest_cli("MDW"),
+    "KNYC": fetch_latest_cli("NYC"),
+}
+
+snapshot["cli_reports"] = cli_reports
