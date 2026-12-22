@@ -28,6 +28,55 @@ def fetch_nws(station_code: str, lat: float, lon: float) -> dict:
         else []
     )
 
+import re
+import requests
+
+NWS_HEADERS = {
+    "User-Agent": "kalshi-prediction-data (github.com/rctrash0/kalshi-prediction-data)"
+}
+
+def fetch_latest_cli(issued_by: str) -> dict:
+    """
+    Fetch the latest NWS Daily Climate Report (CLI) via api.weather.gov.
+    issued_by: 'AUS' (KAUS), 'MDW' (KMDW), or 'NYC' (KNYC).
+    """
+    list_url = f"https://api.weather.gov/products/types/CLI/locations/{issued_by}"
+    try:
+        r = requests.get(list_url, headers=NWS_HEADERS, timeout=15)
+        r.raise_for_status()
+        products = r.json().get("@graph", [])
+        if not products:
+            return {"issued_by": issued_by, "error": "no CLI products found"}
+
+        latest_id = products[0]["id"]
+        prod_url = f"https://api.weather.gov/products/{latest_id}"
+        p = requests.get(prod_url, headers=NWS_HEADERS, timeout=15)
+        p.raise_for_status()
+        data = p.json()
+        text = data.get("productText", "")
+
+        # Parse the MAXIMUM temperature line (e.g., "MAXIMUM         71   2:14 PM")
+        max_match = re.search(
+            r"^\s*MAXIMUM\s+(-?\d+)\s+([0-9:]+\s*(?:AM|PM))?",
+            text,
+            re.MULTILINE,
+        )
+        summary_match = re.search(
+            r"CLIMATE SUMMARY FOR\s+([A-Z]+\s+\d+\s+\d{4})",
+            text,
+        )
+        return {
+            "issued_by": issued_by,
+            "issuance_time": data.get("issuanceTime"),
+            "summary_date": summary_match.group(1) if summary_match else None,
+            "max_temp_f": int(max_match.group(1)) if max_match else None,
+            "max_time_local": max_match.group(2).strip() if (max_match and max_match.group(2)) else None,
+            "product_url": prod_url,
+            "is_preliminary": "VALID AS OF" in text.upper(),
+        }
+    except Exception as e:
+        return {"issued_by": issued_by, "error": str(e)}
+
     temp_c = obs.get("temperature", {}).get("value")
     temp_f = round(temp_c * 9 / 5 + 32, 1) if temp_c is not None else None
     return {
