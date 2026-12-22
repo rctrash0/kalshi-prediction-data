@@ -1,5 +1,5 @@
 {
-  "captured_utc": "2026-12-22T13:37:18.461551+00:00",
+  "captured_utc": "2026-12-22T14:45:19.588873+00:00",
   "stations": {
     "KMDW": {
       "weather": null,
@@ -7,15 +7,15 @@
         {
           "ticker": "KXHIGHCHI-26DEC22-T60",
           "title": "61\u00b0 or above",
-          "last_price": "0.0900",
+          "last_price": "0.0800",
           "book": {
-            "yes_bid": 0.08,
-            "yes_bid_sz": 26.0,
-            "yes_ask": 0.1,
-            "no_bid_sz_at_ask": 63.63,
-            "yes_spread": 0.02,
-            "no_bid": 0.9,
-            "no_ask": 0.92
+            "yes_bid": 0.07,
+            "yes_bid_sz": 66.22,
+            "yes_ask": 0.08,
+            "no_bid_sz_at_ask": 99.7,
+            "yes_spread": 0.01,
+            "no_bid": 0.92,
+            "no_ask": 0.93
           }
         },
         {
@@ -26,7 +26,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 786.4,
+            "no_bid_sz_at_ask": 796.4,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -35,29 +35,29 @@
         {
           "ticker": "KXHIGHCHI-26DEC22-B59.5",
           "title": "59\u00b0 to 60\u00b0",
-          "last_price": "0.4400",
+          "last_price": "0.4500",
           "book": {
-            "yes_bid": 0.43,
-            "yes_bid_sz": 2.0,
-            "yes_ask": 0.45,
-            "no_bid_sz_at_ask": 28.0,
-            "yes_spread": 0.02,
-            "no_bid": 0.55,
-            "no_ask": 0.57
+            "yes_bid": 0.41,
+            "yes_bid_sz": 7.43,
+            "yes_ask": 0.44,
+            "no_bid_sz_at_ask": 7.0,
+            "yes_spread": 0.03,
+            "no_bid": 0.56,
+            "no_ask": 0.59
           }
         },
         {
           "ticker": "KXHIGHCHI-26DEC22-B57.5",
           "title": "57\u00b0 to 58\u00b0",
-          "last_price": "0.4000",
+          "last_price": "0.4100",
           "book": {
-            "yes_bid": 0.4,
-            "yes_bid_sz": 8.33,
+            "yes_bid": 0.38,
+            "yes_bid_sz": 7.0,
             "yes_ask": 0.41,
-            "no_bid_sz_at_ask": 72.0,
-            "yes_spread": 0.01,
+            "no_bid_sz_at_ask": 49.36,
+            "yes_spread": 0.03,
             "no_bid": 0.59,
-            "no_ask": 0.6
+            "no_ask": 0.62
           }
         },
         {
@@ -66,26 +66,26 @@
           "last_price": "0.1000",
           "book": {
             "yes_bid": 0.07,
-            "yes_bid_sz": 143.0,
-            "yes_ask": 0.09,
-            "no_bid_sz_at_ask": 15.0,
-            "yes_spread": 0.02,
-            "no_bid": 0.91,
+            "yes_bid_sz": 19.0,
+            "yes_ask": 0.1,
+            "no_bid_sz_at_ask": 28.0,
+            "yes_spread": 0.03,
+            "no_bid": 0.9,
             "no_ask": 0.93
           }
         },
         {
           "ticker": "KXHIGHCHI-26DEC22-B53.5",
           "title": "53\u00b0 to 54\u00b0",
-          "last_price": "0.0100",
+          "last_price": "0.0200",
           "book": {
-            "yes_bid": null,
-            "yes_bid_sz": 0.0,
-            "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 35.0,
-            "yes_spread": null,
-            "no_bid": 0.99,
-            "no_ask": null
+            "yes_bid": 0.01,
+            "yes_bid_sz": 32.2,
+            "yes_ask": 0.02,
+            "no_bid_sz_at_ask": 133.0,
+            "yes_spread": 0.01,
+            "no_bid": 0.98,
+            "no_ask": 0.99
           }
         }
       ]
@@ -101,7 +101,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 760.82,
+            "no_bid_sz_at_ask": 182.89,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -110,15 +110,15 @@
         {
           "ticker": "KXHIGHAUS-26DEC22-T72",
           "title": "71\u00b0 or below",
-          "last_price": "0.2400",
+          "last_price": "0.2200",
           "book": {
-            "yes_bid": 0.24,
-            "yes_bid_sz": 5.53,
-            "yes_ask": 0.25,
-            "no_bid_sz_at_ask": 128.0,
-            "yes_spread": 0.01,
-            "no_bid": 0.75,
-            "no_ask": 0.76
+            "yes_bid": 0.21,
+            "yes_bid_sz": 22.0,
+            "yes_ask": 0.24,
+            "no_bid_sz_at_ask": 83.0,
+            "yes_spread": 0.03,
+            "no_bid": 0.76,
+            "no_ask": 0.79
           }
         },
         {
@@ -127,9 +127,9 @@
           "last_price": "0.0100",
           "book": {
             "yes_bid": 0.01,
-            "yes_bid_sz": 1442.0,
+            "yes_bid_sz": 1197.79,
             "yes_ask": 0.02,
-            "no_bid_sz_at_ask": 231.06,
+            "no_bid_sz_at_ask": 133.06,
             "yes_spread": 0.01,
             "no_bid": 0.98,
             "no_ask": 0.99
@@ -138,43 +138,43 @@
         {
           "ticker": "KXHIGHAUS-26DEC22-B76.5",
           "title": "76\u00b0 to 77\u00b0",
-          "last_price": "0.0800",
+          "last_price": "0.1200",
           "book": {
-            "yes_bid": 0.06,
-            "yes_bid_sz": 38.69,
-            "yes_ask": 0.08,
-            "no_bid_sz_at_ask": 13.13,
-            "yes_spread": 0.02,
-            "no_bid": 0.92,
-            "no_ask": 0.94
+            "yes_bid": 0.13,
+            "yes_bid_sz": 3.0,
+            "yes_ask": 0.14,
+            "no_bid_sz_at_ask": 2.0,
+            "yes_spread": 0.01,
+            "no_bid": 0.86,
+            "no_ask": 0.87
           }
         },
         {
           "ticker": "KXHIGHAUS-26DEC22-B74.5",
           "title": "74\u00b0 to 75\u00b0",
-          "last_price": "0.3800",
+          "last_price": "0.3200",
           "book": {
-            "yes_bid": 0.37,
-            "yes_bid_sz": 12.0,
-            "yes_ask": 0.38,
-            "no_bid_sz_at_ask": 14.0,
+            "yes_bid": 0.34,
+            "yes_bid_sz": 118.0,
+            "yes_ask": 0.35,
+            "no_bid_sz_at_ask": 3.0,
             "yes_spread": 0.01,
-            "no_bid": 0.62,
-            "no_ask": 0.63
+            "no_bid": 0.65,
+            "no_ask": 0.66
           }
         },
         {
           "ticker": "KXHIGHAUS-26DEC22-B72.5",
           "title": "72\u00b0 to 73\u00b0",
-          "last_price": "0.2900",
+          "last_price": "0.2600",
           "book": {
-            "yes_bid": 0.28,
-            "yes_bid_sz": 5.0,
-            "yes_ask": 0.29,
-            "no_bid_sz_at_ask": 99.72,
-            "yes_spread": 0.01,
-            "no_bid": 0.71,
-            "no_ask": 0.72
+            "yes_bid": 0.25,
+            "yes_bid_sz": 26.0,
+            "yes_ask": 0.28,
+            "no_bid_sz_at_ask": 11.0,
+            "yes_spread": 0.03,
+            "no_bid": 0.72,
+            "no_ask": 0.75
           }
         }
       ]
@@ -190,7 +190,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 669.04,
+            "no_bid_sz_at_ask": 10968.29,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -204,7 +204,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 11999.64,
+            "no_bid_sz_at_ask": 12306.38,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -213,43 +213,43 @@
         {
           "ticker": "KXHIGHNY-26DEC22-B49.5",
           "title": "49\u00b0 to 50\u00b0",
-          "last_price": "0.0300",
+          "last_price": "0.0200",
           "book": {
-            "yes_bid": 0.03,
-            "yes_bid_sz": 142.0,
-            "yes_ask": 0.04,
-            "no_bid_sz_at_ask": 10.86,
+            "yes_bid": 0.02,
+            "yes_bid_sz": 151.09,
+            "yes_ask": 0.03,
+            "no_bid_sz_at_ask": 141.0,
             "yes_spread": 0.01,
-            "no_bid": 0.96,
-            "no_ask": 0.97
+            "no_bid": 0.97,
+            "no_ask": 0.98
           }
         },
         {
           "ticker": "KXHIGHNY-26DEC22-B47.5",
           "title": "47\u00b0 to 48\u00b0",
-          "last_price": "0.5200",
+          "last_price": "0.4000",
           "book": {
-            "yes_bid": 0.51,
-            "yes_bid_sz": 94.02,
-            "yes_ask": 0.52,
-            "no_bid_sz_at_ask": 18.0,
-            "yes_spread": 0.01,
-            "no_bid": 0.48,
-            "no_ask": 0.49
+            "yes_bid": 0.39,
+            "yes_bid_sz": 40.0,
+            "yes_ask": 0.43,
+            "no_bid_sz_at_ask": 2.01,
+            "yes_spread": 0.04,
+            "no_bid": 0.57,
+            "no_ask": 0.61
           }
         },
         {
           "ticker": "KXHIGHNY-26DEC22-B45.5",
           "title": "45\u00b0 to 46\u00b0",
-          "last_price": "0.4400",
+          "last_price": "0.5900",
           "book": {
-            "yes_bid": 0.43,
-            "yes_bid_sz": 94.99,
-            "yes_ask": 0.44,
-            "no_bid_sz_at_ask": 14.98,
-            "yes_spread": 0.01,
-            "no_bid": 0.56,
-            "no_ask": 0.57
+            "yes_bid": 0.56,
+            "yes_bid_sz": 15.45,
+            "yes_ask": 0.58,
+            "no_bid_sz_at_ask": 37.0,
+            "yes_spread": 0.02,
+            "no_bid": 0.42,
+            "no_ask": 0.44
           }
         },
         {
@@ -258,9 +258,9 @@
           "last_price": "0.0100",
           "book": {
             "yes_bid": 0.01,
-            "yes_bid_sz": 494.02,
+            "yes_bid_sz": 107.37,
             "yes_ask": 0.02,
-            "no_bid_sz_at_ask": 305.56,
+            "no_bid_sz_at_ask": 204.0,
             "yes_spread": 0.01,
             "no_bid": 0.98,
             "no_ask": 0.99
@@ -272,12 +272,12 @@
   "cli_reports": {
     "KAUS": {
       "issued_by": "AUS",
-      "issuance_time": "2026-12-22T08:08:00+00:00",
-      "summary_date": "DECEMBER 21 2026",
-      "max_temp_f": 73,
-      "max_time_local": "4:22 PM",
-      "product_url": "https://api.weather.gov/products/8d6d57d6-17d6-4596-9a81-6c72375fc8ba",
-      "is_preliminary": false
+      "issuance_time": "2026-12-22T13:49:00+00:00",
+      "summary_date": "DECEMBER 22 2026",
+      "max_temp_f": 65,
+      "max_time_local": "1:29 AM",
+      "product_url": "https://api.weather.gov/products/829d3320-48a7-4b20-a9db-b5f0ec37dad8",
+      "is_preliminary": true
     },
     "KMDW": {
       "issued_by": "MDW",
