@@ -60,7 +60,7 @@ def fetch_latest_cli(issued_by: str) -> dict:
 
         # Parse the MAXIMUM temperature line (e.g., "MAXIMUM         71   2:14 PM")
         max_match = re.search(
-            r"^\s*MAXIMUM\s+(-?\d+)\s+([0-9:]+\s*[AP]M|MM)",
+            r"^\s*MAXIMUM\s+(-?\d+)[A-Z]?\s+([0-9:]+\s*[AP]M|MM)",
             text,
             re.MULTILINE,
         )
