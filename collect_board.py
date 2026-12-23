@@ -12,21 +12,24 @@ STATIONS = {
     "KAUS": {"series": "KXHIGHAUS",  "lat": 30.1945, "lon": -97.6699},  # verify exact series ticker
     "KNYC": {"series": "KXHIGHNY",  "lat": 40.7789, "lon": -73.9692},
 }
-
-def fetch_nws(station_code: str, lat: float, lon: float) -> dict:
-    obs_url = f"https://api.weather.gov/stations/{station_code}/observations/latest"
-    obs = requests.get(obs_url, headers=NWS_HEADERS, timeout=20).json().get("properties", {})
-
-    pt = requests.get(f"https://api.weather.gov/points/{lat},{lon}", headers=NWS_HEADERS, timeout=20).json().get("properties", {})
-    hourly_url = pt.get("forecastHourly")
-    hourly = (
-        requests.get(hourly_url, headers=NWS_HEADERS, timeout=20)
-        .json()
-        .get("properties", {})
-        .get("periods", [])[:8]
-        if hourly_url
-        else []
-    )
+def fetch_nws(station_code: str, lat: float, lon: float):
+    try:
+        obs_url = f"https://api.weather.gov/stations/{station_code}/observations/latest"
+        obs = requests.get(obs_url, headers=NWS_HEADERS, timeout=15).json()
+        pt = requests.get(f"https://api.weather.gov/points/{lat},{lon}", headers=NWS_HEADERS, timeout=15).json().get("properties", {})
+        hourly_url = pt.get("forecastHourly")
+        hourly = (
+            requests.get(hourly_url, headers=NWS_HEADERS, timeout=15)
+            .json()
+            .get("properties", {})
+            .get("periods", [])[:8]
+            if hourly_url
+            else []
+        )
+        return {"obs": obs, "hourly": hourly}
+    except Exception as e:
+        print(f"[fetch_nws error for {station_code}]: {e}")
+        return None
 
 import re
 import requests
