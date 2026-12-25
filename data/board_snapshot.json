@@ -1,375 +1,433 @@
 {
-  "captured_utc": "2026-12-25T16:44:01.057703+00:00",
+  "captured_utc": "2026-12-25T16:47:14.337921+00:00",
   "stations": {
     "KMDW": {
       "weather": {
-        "obs": {
-          "@context": [
-            "https://geojson.org/geojson-ld/geojson-context.jsonld",
-            {
-              "@version": "1.1",
-              "wx": "https://api.weather.gov/ontology#",
-              "s": "https://schema.org/",
-              "geo": "http://www.opengis.net/ont/geosparql#",
-              "unit": "http://codes.wmo.int/common/unit/",
-              "@vocab": "https://api.weather.gov/ontology#",
-              "geometry": {
-                "@id": "s:GeoCoordinates",
-                "@type": "geo:wktLiteral"
-              },
-              "city": "s:addressLocality",
-              "state": "s:addressRegion",
-              "distance": {
-                "@id": "s:Distance",
-                "@type": "s:QuantitativeValue"
-              },
-              "bearing": {
-                "@type": "s:QuantitativeValue"
-              },
-              "value": {
-                "@id": "s:value"
-              },
-              "unitCode": {
-                "@id": "s:unitCode",
-                "@type": "@id"
-              },
-              "forecastOffice": {
-                "@type": "@id"
-              },
-              "forecastGridData": {
-                "@type": "@id"
-              },
-              "publicZone": {
-                "@type": "@id"
-              },
-              "county": {
-                "@type": "@id"
-              }
-            }
-          ],
-          "id": "https://api.weather.gov/stations/KMDW/observations/2026-12-25T16:15:00+00:00",
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              -87.76,
-              41.78
-            ]
-          },
-          "properties": {
-            "@id": "https://api.weather.gov/stations/KMDW/observations/2026-12-25T16:15:00+00:00",
-            "@type": "wx:ObservationStation",
-            "elevation": {
-              "unitCode": "wmoUnit:m",
-              "value": 186
-            },
-            "station": "https://api.weather.gov/stations/KMDW",
-            "stationId": "KMDW",
-            "stationName": "Chicago, Chicago Midway Airport",
-            "provider": "ASOS-HFM",
-            "subProvider": "",
-            "timestamp": "2026-12-25T16:15:00+00:00",
-            "rawMessage": "",
-            "textDescription": "Mostly Clear and Windy",
-            "icon": "https://api.weather.gov/icons/land/day/wind_few?size=medium",
-            "presentWeather": [],
-            "temperature": {
-              "unitCode": "wmoUnit:degC",
-              "value": -3,
-              "qualityControl": "V"
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -13,
-              "qualityControl": "V"
-            },
-            "windDirection": {
-              "unitCode": "wmoUnit:degree_(angle)",
-              "value": 260,
-              "qualityControl": "V"
-            },
-            "windSpeed": {
-              "unitCode": "wmoUnit:km_h-1",
-              "value": 31.5,
-              "qualityControl": "V"
-            },
-            "windGust": {
-              "unitCode": "wmoUnit:km_h-1",
-              "value": 48.168,
-              "qualityControl": "S"
-            },
-            "barometricPressure": {
-              "unitCode": "wmoUnit:Pa",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "seaLevelPressure": {
-              "unitCode": "wmoUnit:Pa",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "visibility": {
-              "unitCode": "wmoUnit:m",
-              "value": 16093.44,
-              "qualityControl": "C"
-            },
-            "maxTemperatureLast24Hours": {
-              "unitCode": "wmoUnit:degC",
-              "value": null
-            },
-            "minTemperatureLast24Hours": {
-              "unitCode": "wmoUnit:degC",
-              "value": null
-            },
-            "precipitationLast3Hours": {
-              "unitCode": "wmoUnit:mm",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 46.035992789337,
-              "qualityControl": "V"
-            },
-            "windChill": {
-              "unitCode": "wmoUnit:degC",
-              "value": -10.535014909557777,
-              "qualityControl": "V"
-            },
-            "heatIndex": {
-              "unitCode": "wmoUnit:degC",
-              "value": null,
-              "qualityControl": "V"
-            },
-            "cloudLayers": [
-              {
-                "base": {
-                  "unitCode": "wmoUnit:m",
-                  "value": 914.4
-                },
-                "amount": "FEW"
-              }
-            ]
-          }
+        "station": "KMDW",
+        "timezone": "America/Chicago",
+        "obs_latest": {
+          "timestamp_utc": "2026-12-25T16:15:00+00:00",
+          "timestamp_local": "2026-12-25T10:15:00-06:00",
+          "temp_f": 26.6,
+          "text": "Mostly Clear and Windy"
         },
+        "obs_since_midnight": [
+          {
+            "timestamp_utc": "2026-12-25T06:53:00+00:00",
+            "timestamp_local": "2026-12-25T00:53:00-06:00",
+            "temp_f": 21.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T07:53:00+00:00",
+            "timestamp_local": "2026-12-25T01:53:00-06:00",
+            "temp_f": 21.9,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T08:00:00+00:00",
+            "timestamp_local": "2026-12-25T02:00:00-06:00",
+            "temp_f": 21.2,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T08:25:00+00:00",
+            "timestamp_local": "2026-12-25T02:25:00-06:00",
+            "temp_f": 21.2,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T08:30:00+00:00",
+            "timestamp_local": "2026-12-25T02:30:00-06:00",
+            "temp_f": 21.2,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T08:53:00+00:00",
+            "timestamp_local": "2026-12-25T02:53:00-06:00",
+            "temp_f": 21.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T09:05:00+00:00",
+            "timestamp_local": "2026-12-25T03:05:00-06:00",
+            "temp_f": 21.2,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T09:10:00+00:00",
+            "timestamp_local": "2026-12-25T03:10:00-06:00",
+            "temp_f": 21.2,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T09:53:00+00:00",
+            "timestamp_local": "2026-12-25T03:53:00-06:00",
+            "temp_f": 21.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T10:05:00+00:00",
+            "timestamp_local": "2026-12-25T04:05:00-06:00",
+            "temp_f": 21.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T10:10:00+00:00",
+            "timestamp_local": "2026-12-25T04:10:00-06:00",
+            "temp_f": 21.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T10:55:00+00:00",
+            "timestamp_local": "2026-12-25T04:55:00-06:00",
+            "temp_f": 21.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T11:50:00+00:00",
+            "timestamp_local": "2026-12-25T05:50:00-06:00",
+            "temp_f": 21.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T11:53:00+00:00",
+            "timestamp_local": "2026-12-25T05:53:00-06:00",
+            "temp_f": 19.9,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T11:55:00+00:00",
+            "timestamp_local": "2026-12-25T05:55:00-06:00",
+            "temp_f": 19.4,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T12:53:00+00:00",
+            "timestamp_local": "2026-12-25T06:53:00-06:00",
+            "temp_f": 19.9,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:15:00+00:00",
+            "timestamp_local": "2026-12-25T07:15:00-06:00",
+            "temp_f": 19.4,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:20:00+00:00",
+            "timestamp_local": "2026-12-25T07:20:00-06:00",
+            "temp_f": 19.4,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:45:00+00:00",
+            "timestamp_local": "2026-12-25T07:45:00-06:00",
+            "temp_f": 21.2,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:53:00+00:00",
+            "timestamp_local": "2026-12-25T07:53:00-06:00",
+            "temp_f": 21.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T14:00:00+00:00",
+            "timestamp_local": "2026-12-25T08:00:00-06:00",
+            "temp_f": 21.2,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T14:30:00+00:00",
+            "timestamp_local": "2026-12-25T08:30:00-06:00",
+            "temp_f": 21.2,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T14:35:00+00:00",
+            "timestamp_local": "2026-12-25T08:35:00-06:00",
+            "temp_f": 21.2,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T14:53:00+00:00",
+            "timestamp_local": "2026-12-25T08:53:00-06:00",
+            "temp_f": 23.0,
+            "text": "Windy"
+          },
+          {
+            "timestamp_utc": "2026-12-25T15:10:00+00:00",
+            "timestamp_local": "2026-12-25T09:10:00-06:00",
+            "temp_f": 23.0,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T15:15:00+00:00",
+            "timestamp_local": "2026-12-25T09:15:00-06:00",
+            "temp_f": 24.8,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T15:20:00+00:00",
+            "timestamp_local": "2026-12-25T09:20:00-06:00",
+            "temp_f": 24.8,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T15:25:00+00:00",
+            "timestamp_local": "2026-12-25T09:25:00-06:00",
+            "temp_f": 24.8,
+            "text": "Mostly Clear and Windy"
+          },
+          {
+            "timestamp_utc": "2026-12-25T15:53:00+00:00",
+            "timestamp_local": "2026-12-25T09:53:00-06:00",
+            "temp_f": 25.0,
+            "text": "Windy"
+          },
+          {
+            "timestamp_utc": "2026-12-25T16:05:00+00:00",
+            "timestamp_local": "2026-12-25T10:05:00-06:00",
+            "temp_f": 26.6,
+            "text": "Mostly Clear and Windy"
+          },
+          {
+            "timestamp_utc": "2026-12-25T16:10:00+00:00",
+            "timestamp_local": "2026-12-25T10:10:00-06:00",
+            "temp_f": 26.6,
+            "text": "Mostly Clear and Windy"
+          },
+          {
+            "timestamp_utc": "2026-12-25T16:15:00+00:00",
+            "timestamp_local": "2026-12-25T10:15:00-06:00",
+            "temp_f": 26.6,
+            "text": "Mostly Clear and Windy"
+          }
+        ],
+        "running_max_f": 26.6,
+        "running_max_time_local": "2026-12-25 10:15 AM CST",
         "hourly": [
           {
-            "number": 1,
-            "name": "",
-            "startTime": "2026-12-25T10:00:00-06:00",
-            "endTime": "2026-12-25T11:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 26,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -10
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 61
-            },
-            "windSpeed": "15 mph",
-            "windDirection": "WSW",
-            "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T10:00:00-06:00",
+            "temp_f": 25,
+            "sky": "Sunny",
+            "wind": "15 mph"
           },
           {
-            "number": 2,
-            "name": "",
-            "startTime": "2026-12-25T11:00:00-06:00",
-            "endTime": "2026-12-25T12:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 28,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -10.555555555555555
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 52
-            },
-            "windSpeed": "15 mph",
-            "windDirection": "WSW",
-            "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T11:00:00-06:00",
+            "temp_f": 28,
+            "sky": "Sunny",
+            "wind": "15 mph"
           },
           {
-            "number": 3,
-            "name": "",
-            "startTime": "2026-12-25T12:00:00-06:00",
-            "endTime": "2026-12-25T13:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 31,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -11.666666666666666
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 43
-            },
-            "windSpeed": "15 mph",
-            "windDirection": "WSW",
-            "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T12:00:00-06:00",
+            "temp_f": 31,
+            "sky": "Sunny",
+            "wind": "15 mph"
           },
           {
-            "number": 4,
-            "name": "",
-            "startTime": "2026-12-25T13:00:00-06:00",
-            "endTime": "2026-12-25T14:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 34,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -11.666666666666666
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 39
-            },
-            "windSpeed": "15 mph",
-            "windDirection": "WSW",
-            "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T13:00:00-06:00",
+            "temp_f": 33,
+            "sky": "Sunny",
+            "wind": "15 mph"
           },
           {
-            "number": 5,
-            "name": "",
-            "startTime": "2026-12-25T14:00:00-06:00",
-            "endTime": "2026-12-25T15:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 35,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -10.555555555555555
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 40
-            },
-            "windSpeed": "15 mph",
-            "windDirection": "WSW",
-            "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T14:00:00-06:00",
+            "temp_f": 34,
+            "sky": "Sunny",
+            "wind": "15 mph"
           },
           {
-            "number": 6,
-            "name": "",
-            "startTime": "2026-12-25T15:00:00-06:00",
-            "endTime": "2026-12-25T16:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 35,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -10
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 41
-            },
-            "windSpeed": "15 mph",
-            "windDirection": "SW",
-            "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
-            "shortForecast": "Mostly Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T15:00:00-06:00",
+            "temp_f": 35,
+            "sky": "Mostly Sunny",
+            "wind": "15 mph"
           },
           {
-            "number": 7,
-            "name": "",
-            "startTime": "2026-12-25T16:00:00-06:00",
-            "endTime": "2026-12-25T17:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 36,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -9.444444444444445
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 42
-            },
-            "windSpeed": "15 mph",
-            "windDirection": "SW",
-            "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-            "shortForecast": "Partly Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T16:00:00-06:00",
+            "temp_f": 35,
+            "sky": "Partly Sunny",
+            "wind": "15 mph"
           },
           {
-            "number": 8,
-            "name": "",
-            "startTime": "2026-12-25T17:00:00-06:00",
-            "endTime": "2026-12-25T18:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 35,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -7.777777777777778
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 49
-            },
-            "windSpeed": "15 mph",
-            "windDirection": "SSW",
-            "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
-            "shortForecast": "Mostly Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T17:00:00-06:00",
+            "temp_f": 34,
+            "sky": "Mostly Sunny",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-25T18:00:00-06:00",
+            "temp_f": 34,
+            "sky": "Mostly Cloudy",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-25T19:00:00-06:00",
+            "temp_f": 34,
+            "sky": "Partly Cloudy",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-25T20:00:00-06:00",
+            "temp_f": 34,
+            "sky": "Partly Cloudy",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-25T21:00:00-06:00",
+            "temp_f": 35,
+            "sky": "Partly Cloudy",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-25T22:00:00-06:00",
+            "temp_f": 35,
+            "sky": "Partly Cloudy",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-25T23:00:00-06:00",
+            "temp_f": 35,
+            "sky": "Partly Cloudy",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-26T00:00:00-06:00",
+            "temp_f": 35,
+            "sky": "Mostly Cloudy",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-26T01:00:00-06:00",
+            "temp_f": 36,
+            "sky": "Mostly Cloudy",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-26T02:00:00-06:00",
+            "temp_f": 35,
+            "sky": "Mostly Cloudy",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-26T03:00:00-06:00",
+            "temp_f": 35,
+            "sky": "Mostly Cloudy",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-26T04:00:00-06:00",
+            "temp_f": 34,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T05:00:00-06:00",
+            "temp_f": 34,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T06:00:00-06:00",
+            "temp_f": 34,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T07:00:00-06:00",
+            "temp_f": 34,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T08:00:00-06:00",
+            "temp_f": 35,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T09:00:00-06:00",
+            "temp_f": 37,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T10:00:00-06:00",
+            "temp_f": 39,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T11:00:00-06:00",
+            "temp_f": 41,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T12:00:00-06:00",
+            "temp_f": 42,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T13:00:00-06:00",
+            "temp_f": 43,
+            "sky": "Mostly Cloudy",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T14:00:00-06:00",
+            "temp_f": 44,
+            "sky": "Mostly Cloudy",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T15:00:00-06:00",
+            "temp_f": 44,
+            "sky": "Cloudy",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T16:00:00-06:00",
+            "temp_f": 42,
+            "sky": "Mostly Cloudy",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T17:00:00-06:00",
+            "temp_f": 40,
+            "sky": "Mostly Cloudy",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T18:00:00-06:00",
+            "temp_f": 37,
+            "sky": "Chance Rain",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T19:00:00-06:00",
+            "temp_f": 36,
+            "sky": "Chance Rain",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-26T20:00:00-06:00",
+            "temp_f": 36,
+            "sky": "Chance Rain",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-26T21:00:00-06:00",
+            "temp_f": 35,
+            "sky": "Chance Rain And Snow",
+            "wind": "0 mph"
           }
-        ]
+        ],
+        "forecast_max_f": 35,
+        "forecast_max_time_local": "2026-12-25T15:00:00-06:00",
+        "errors": []
       },
       "markets": [
         {
@@ -403,15 +461,15 @@
         {
           "ticker": "KXHIGHCHI-26DEC26-B47.5",
           "title": "47\u00b0 to 48\u00b0",
-          "last_price": "0.1200",
+          "last_price": "0.1600",
           "book": {
-            "yes_bid": 0.12,
-            "yes_bid_sz": 16.0,
-            "yes_ask": 0.15,
-            "no_bid_sz_at_ask": 12.0,
-            "yes_spread": 0.03,
-            "no_bid": 0.85,
-            "no_ask": 0.88
+            "yes_bid": 0.14,
+            "yes_bid_sz": 1.5,
+            "yes_ask": 0.18,
+            "no_bid_sz_at_ask": 44.5,
+            "yes_spread": 0.04,
+            "no_bid": 0.82,
+            "no_ask": 0.86
           }
         },
         {
@@ -422,7 +480,7 @@
             "yes_bid": 0.51,
             "yes_bid_sz": 2.01,
             "yes_ask": 0.52,
-            "no_bid_sz_at_ask": 1.01,
+            "no_bid_sz_at_ask": 29.01,
             "yes_spread": 0.01,
             "no_bid": 0.48,
             "no_ask": 0.49
@@ -434,9 +492,9 @@
           "last_price": "0.2800",
           "book": {
             "yes_bid": 0.28,
-            "yes_bid_sz": 109.61,
+            "yes_bid_sz": 83.61,
             "yes_ask": 0.29,
-            "no_bid_sz_at_ask": 17.01,
+            "no_bid_sz_at_ask": 17.0,
             "yes_spread": 0.01,
             "no_bid": 0.71,
             "no_ask": 0.72
@@ -448,7 +506,7 @@
           "last_price": "0.0400",
           "book": {
             "yes_bid": 0.04,
-            "yes_bid_sz": 161.0,
+            "yes_bid_sz": 111.0,
             "yes_ask": 0.05,
             "no_bid_sz_at_ask": 138.05,
             "yes_spread": 0.01,
@@ -473,15 +531,15 @@
         {
           "ticker": "KXHIGHCHI-26DEC25-T35",
           "title": "34\u00b0 or below",
-          "last_price": "0.0500",
+          "last_price": "0.0400",
           "book": {
-            "yes_bid": 0.04,
-            "yes_bid_sz": 27.0,
-            "yes_ask": 0.06,
-            "no_bid_sz_at_ask": 23.0,
-            "yes_spread": 0.02,
-            "no_bid": 0.94,
-            "no_ask": 0.96
+            "yes_bid": 0.03,
+            "yes_bid_sz": 92.0,
+            "yes_ask": 0.04,
+            "no_bid_sz_at_ask": 0.84,
+            "yes_spread": 0.01,
+            "no_bid": 0.96,
+            "no_ask": 0.97
           }
         },
         {
@@ -506,7 +564,7 @@
             "yes_bid": 0.02,
             "yes_bid_sz": 75.0,
             "yes_ask": 0.03,
-            "no_bid_sz_at_ask": 229.0,
+            "no_bid_sz_at_ask": 113.0,
             "yes_spread": 0.01,
             "no_bid": 0.97,
             "no_ask": 0.98
@@ -519,10 +577,10 @@
           "book": {
             "yes_bid": 0.54,
             "yes_bid_sz": 8.0,
-            "yes_ask": 0.56,
-            "no_bid_sz_at_ask": 0.97,
-            "yes_spread": 0.02,
-            "no_bid": 0.44,
+            "yes_ask": 0.57,
+            "no_bid_sz_at_ask": 1.0,
+            "yes_spread": 0.03,
+            "no_bid": 0.43,
             "no_ask": 0.46
           }
         },
@@ -533,10 +591,10 @@
           "book": {
             "yes_bid": 0.38,
             "yes_bid_sz": 17.0,
-            "yes_ask": 0.41,
-            "no_bid_sz_at_ask": 1.0,
-            "yes_spread": 0.03,
-            "no_bid": 0.59,
+            "yes_ask": 0.4,
+            "no_bid_sz_at_ask": 4.0,
+            "yes_spread": 0.02,
+            "no_bid": 0.6,
             "no_ask": 0.62
           }
         }
@@ -544,373 +602,371 @@
     },
     "KAUS": {
       "weather": {
-        "obs": {
-          "@context": [
-            "https://geojson.org/geojson-ld/geojson-context.jsonld",
-            {
-              "@version": "1.1",
-              "wx": "https://api.weather.gov/ontology#",
-              "s": "https://schema.org/",
-              "geo": "http://www.opengis.net/ont/geosparql#",
-              "unit": "http://codes.wmo.int/common/unit/",
-              "@vocab": "https://api.weather.gov/ontology#",
-              "geometry": {
-                "@id": "s:GeoCoordinates",
-                "@type": "geo:wktLiteral"
-              },
-              "city": "s:addressLocality",
-              "state": "s:addressRegion",
-              "distance": {
-                "@id": "s:Distance",
-                "@type": "s:QuantitativeValue"
-              },
-              "bearing": {
-                "@type": "s:QuantitativeValue"
-              },
-              "value": {
-                "@id": "s:value"
-              },
-              "unitCode": {
-                "@id": "s:unitCode",
-                "@type": "@id"
-              },
-              "forecastOffice": {
-                "@type": "@id"
-              },
-              "forecastGridData": {
-                "@type": "@id"
-              },
-              "publicZone": {
-                "@type": "@id"
-              },
-              "county": {
-                "@type": "@id"
-              }
-            }
-          ],
-          "id": "https://api.weather.gov/stations/KAUS/observations/2026-12-25T16:05:00+00:00",
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              -97.68,
-              30.18
-            ]
-          },
-          "properties": {
-            "@id": "https://api.weather.gov/stations/KAUS/observations/2026-12-25T16:05:00+00:00",
-            "@type": "wx:ObservationStation",
-            "elevation": {
-              "unitCode": "wmoUnit:m",
-              "value": 148
-            },
-            "station": "https://api.weather.gov/stations/KAUS",
-            "stationId": "KAUS",
-            "stationName": "Austin-Bergstrom International Airport",
-            "provider": "ASOS-HFM",
-            "subProvider": "",
-            "timestamp": "2026-12-25T16:05:00+00:00",
-            "rawMessage": "",
-            "textDescription": "Clear",
-            "icon": "https://api.weather.gov/icons/land/day/skc?size=medium",
-            "presentWeather": [],
-            "temperature": {
-              "unitCode": "wmoUnit:degC",
-              "value": 9,
-              "qualityControl": "V"
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -2,
-              "qualityControl": "V"
-            },
-            "windDirection": {
-              "unitCode": "wmoUnit:degree_(angle)",
-              "value": 200,
-              "qualityControl": "V"
-            },
-            "windSpeed": {
-              "unitCode": "wmoUnit:km_h-1",
-              "value": 18.504,
-              "qualityControl": "V"
-            },
-            "windGust": {
-              "unitCode": "wmoUnit:km_h-1",
-              "value": 29.628,
-              "qualityControl": "C"
-            },
-            "barometricPressure": {
-              "unitCode": "wmoUnit:Pa",
-              "value": 102912.35,
-              "qualityControl": "V"
-            },
-            "seaLevelPressure": {
-              "unitCode": "wmoUnit:Pa",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "visibility": {
-              "unitCode": "wmoUnit:m",
-              "value": 16093.44,
-              "qualityControl": "C"
-            },
-            "maxTemperatureLast24Hours": {
-              "unitCode": "wmoUnit:degC",
-              "value": null
-            },
-            "minTemperatureLast24Hours": {
-              "unitCode": "wmoUnit:degC",
-              "value": null
-            },
-            "precipitationLast3Hours": {
-              "unitCode": "wmoUnit:mm",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 46.042482901757,
-              "qualityControl": "V"
-            },
-            "windChill": {
-              "unitCode": "wmoUnit:degC",
-              "value": 6.284155252647222,
-              "qualityControl": "V"
-            },
-            "heatIndex": {
-              "unitCode": "wmoUnit:degC",
-              "value": null,
-              "qualityControl": "V"
-            },
-            "cloudLayers": [
-              {
-                "base": {
-                  "unitCode": "wmoUnit:m",
-                  "value": 3810
-                },
-                "amount": "CLR"
-              }
-            ]
-          }
+        "station": "KAUS",
+        "timezone": "America/Chicago",
+        "obs_latest": {
+          "timestamp_utc": "2026-12-25T16:05:00+00:00",
+          "timestamp_local": "2026-12-25T10:05:00-06:00",
+          "temp_f": 48.2,
+          "text": "Clear"
         },
+        "obs_since_midnight": [
+          {
+            "timestamp_utc": "2026-12-25T06:53:00+00:00",
+            "timestamp_local": "2026-12-25T00:53:00-06:00",
+            "temp_f": 26.1,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T07:53:00+00:00",
+            "timestamp_local": "2026-12-25T01:53:00-06:00",
+            "temp_f": 25.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T08:53:00+00:00",
+            "timestamp_local": "2026-12-25T02:53:00-06:00",
+            "temp_f": 28.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T09:05:00+00:00",
+            "timestamp_local": "2026-12-25T03:05:00-06:00",
+            "temp_f": 26.6,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T09:10:00+00:00",
+            "timestamp_local": "2026-12-25T03:10:00-06:00",
+            "temp_f": 24.8,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T09:53:00+00:00",
+            "timestamp_local": "2026-12-25T03:53:00-06:00",
+            "temp_f": 23.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T11:45:00+00:00",
+            "timestamp_local": "2026-12-25T05:45:00-06:00",
+            "temp_f": 23.0,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T11:50:00+00:00",
+            "timestamp_local": "2026-12-25T05:50:00-06:00",
+            "temp_f": 23.0,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T11:53:00+00:00",
+            "timestamp_local": "2026-12-25T05:53:00-06:00",
+            "temp_f": 21.9,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T11:55:00+00:00",
+            "timestamp_local": "2026-12-25T05:55:00-06:00",
+            "temp_f": 21.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T12:00:00+00:00",
+            "timestamp_local": "2026-12-25T06:00:00-06:00",
+            "temp_f": 23.0,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T12:05:00+00:00",
+            "timestamp_local": "2026-12-25T06:05:00-06:00",
+            "temp_f": 23.0,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T12:53:00+00:00",
+            "timestamp_local": "2026-12-25T06:53:00-06:00",
+            "temp_f": 23.0,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:20:00+00:00",
+            "timestamp_local": "2026-12-25T07:20:00-06:00",
+            "temp_f": 21.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:45:00+00:00",
+            "timestamp_local": "2026-12-25T07:45:00-06:00",
+            "temp_f": 23.0,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:50:00+00:00",
+            "timestamp_local": "2026-12-25T07:50:00-06:00",
+            "temp_f": 24.8,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:53:00+00:00",
+            "timestamp_local": "2026-12-25T07:53:00-06:00",
+            "temp_f": 25.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T14:53:00+00:00",
+            "timestamp_local": "2026-12-25T08:53:00-06:00",
+            "temp_f": 37.9,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T15:53:00+00:00",
+            "timestamp_local": "2026-12-25T09:53:00-06:00",
+            "temp_f": 48.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T15:55:00+00:00",
+            "timestamp_local": "2026-12-25T09:55:00-06:00",
+            "temp_f": 48.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T16:00:00+00:00",
+            "timestamp_local": "2026-12-25T10:00:00-06:00",
+            "temp_f": 48.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-25T16:05:00+00:00",
+            "timestamp_local": "2026-12-25T10:05:00-06:00",
+            "temp_f": 48.2,
+            "text": "Clear"
+          }
+        ],
+        "running_max_f": 48.2,
+        "running_max_time_local": "2026-12-25 10:05 AM CST",
         "hourly": [
           {
-            "number": 1,
-            "name": "",
-            "startTime": "2026-12-25T09:00:00-06:00",
-            "endTime": "2026-12-25T10:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 39,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -3.888888888888889
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 57
-            },
-            "windSpeed": "5 mph",
-            "windDirection": "SSW",
-            "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T10:00:00-06:00",
+            "temp_f": 46,
+            "sky": "Sunny",
+            "wind": "10 mph"
           },
           {
-            "number": 2,
-            "name": "",
-            "startTime": "2026-12-25T10:00:00-06:00",
-            "endTime": "2026-12-25T11:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 46,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -3.3333333333333335
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 45
-            },
-            "windSpeed": "10 mph",
-            "windDirection": "SSW",
-            "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T11:00:00-06:00",
+            "temp_f": 52,
+            "sky": "Sunny",
+            "wind": "10 mph"
           },
           {
-            "number": 3,
-            "name": "",
-            "startTime": "2026-12-25T11:00:00-06:00",
-            "endTime": "2026-12-25T12:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 52,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -3.3333333333333335
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 36
-            },
-            "windSpeed": "10 mph",
-            "windDirection": "SSW",
-            "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T12:00:00-06:00",
+            "temp_f": 56,
+            "sky": "Sunny",
+            "wind": "10 mph"
           },
           {
-            "number": 4,
-            "name": "",
-            "startTime": "2026-12-25T12:00:00-06:00",
-            "endTime": "2026-12-25T13:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 56,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -3.888888888888889
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 30
-            },
-            "windSpeed": "10 mph",
-            "windDirection": "SSW",
-            "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T13:00:00-06:00",
+            "temp_f": 59,
+            "sky": "Sunny",
+            "wind": "10 mph"
           },
           {
-            "number": 5,
-            "name": "",
-            "startTime": "2026-12-25T13:00:00-06:00",
-            "endTime": "2026-12-25T14:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 59,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -3.888888888888889
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 27
-            },
-            "windSpeed": "10 mph",
-            "windDirection": "S",
-            "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T14:00:00-06:00",
+            "temp_f": 60,
+            "sky": "Sunny",
+            "wind": "10 mph"
           },
           {
-            "number": 6,
-            "name": "",
-            "startTime": "2026-12-25T14:00:00-06:00",
-            "endTime": "2026-12-25T15:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 60,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -3.888888888888889
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 26
-            },
-            "windSpeed": "10 mph",
-            "windDirection": "S",
-            "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T15:00:00-06:00",
+            "temp_f": 61,
+            "sky": "Sunny",
+            "wind": "15 mph"
           },
           {
-            "number": 7,
-            "name": "",
-            "startTime": "2026-12-25T15:00:00-06:00",
-            "endTime": "2026-12-25T16:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 61,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -3.888888888888889
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 25
-            },
-            "windSpeed": "15 mph",
-            "windDirection": "S",
-            "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T16:00:00-06:00",
+            "temp_f": 61,
+            "sky": "Sunny",
+            "wind": "10 mph"
           },
           {
-            "number": 8,
-            "name": "",
-            "startTime": "2026-12-25T16:00:00-06:00",
-            "endTime": "2026-12-25T17:00:00-06:00",
-            "isDaytime": true,
-            "temperature": 61,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 0
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -2.7777777777777777
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 27
-            },
-            "windSpeed": "10 mph",
-            "windDirection": "S",
-            "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
-            "shortForecast": "Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T17:00:00-06:00",
+            "temp_f": 59,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-25T18:00:00-06:00",
+            "temp_f": 55,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-25T19:00:00-06:00",
+            "temp_f": 51,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-25T20:00:00-06:00",
+            "temp_f": 47,
+            "sky": "Mostly Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-25T21:00:00-06:00",
+            "temp_f": 46,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-25T22:00:00-06:00",
+            "temp_f": 45,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-25T23:00:00-06:00",
+            "temp_f": 45,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T00:00:00-06:00",
+            "temp_f": 45,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T01:00:00-06:00",
+            "temp_f": 43,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T02:00:00-06:00",
+            "temp_f": 43,
+            "sky": "Mostly Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T03:00:00-06:00",
+            "temp_f": 44,
+            "sky": "Mostly Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T04:00:00-06:00",
+            "temp_f": 42,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T05:00:00-06:00",
+            "temp_f": 45,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T06:00:00-06:00",
+            "temp_f": 45,
+            "sky": "Sunny",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T07:00:00-06:00",
+            "temp_f": 45,
+            "sky": "Mostly Sunny",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T08:00:00-06:00",
+            "temp_f": 48,
+            "sky": "Mostly Sunny",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T09:00:00-06:00",
+            "temp_f": 53,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T10:00:00-06:00",
+            "temp_f": 59,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T11:00:00-06:00",
+            "temp_f": 64,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T12:00:00-06:00",
+            "temp_f": 69,
+            "sky": "Sunny",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-26T13:00:00-06:00",
+            "temp_f": 71,
+            "sky": "Sunny",
+            "wind": "15 mph"
+          },
+          {
+            "start": "2026-12-26T14:00:00-06:00",
+            "temp_f": 72,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T15:00:00-06:00",
+            "temp_f": 73,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T16:00:00-06:00",
+            "temp_f": 72,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T17:00:00-06:00",
+            "temp_f": 70,
+            "sky": "Sunny",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T18:00:00-06:00",
+            "temp_f": 65,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T19:00:00-06:00",
+            "temp_f": 59,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T20:00:00-06:00",
+            "temp_f": 56,
+            "sky": "Clear",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T21:00:00-06:00",
+            "temp_f": 55,
+            "sky": "Clear",
+            "wind": "5 mph"
           }
-        ]
+        ],
+        "forecast_max_f": 61,
+        "forecast_max_time_local": "2026-12-25T15:00:00-06:00",
+        "errors": []
       },
       "markets": [
         {
@@ -949,7 +1005,7 @@
             "yes_bid": 0.12,
             "yes_bid_sz": 33.0,
             "yes_ask": 0.16,
-            "no_bid_sz_at_ask": 2.0,
+            "no_bid_sz_at_ask": 17.0,
             "yes_spread": 0.04,
             "no_bid": 0.84,
             "no_ask": 0.88
@@ -974,13 +1030,13 @@
           "title": "73\u00b0 to 74\u00b0",
           "last_price": "0.2700",
           "book": {
-            "yes_bid": 0.25,
-            "yes_bid_sz": 1.0,
-            "yes_ask": 0.31,
-            "no_bid_sz_at_ask": 81.0,
-            "yes_spread": 0.06,
-            "no_bid": 0.69,
-            "no_ask": 0.75
+            "yes_bid": 0.27,
+            "yes_bid_sz": 0.01,
+            "yes_ask": 0.29,
+            "no_bid_sz_at_ask": 10.0,
+            "yes_spread": 0.02,
+            "no_bid": 0.71,
+            "no_ask": 0.73
           }
         },
         {
@@ -1056,15 +1112,15 @@
         {
           "ticker": "KXHIGHAUS-26DEC25-B63.5",
           "title": "63\u00b0 to 64\u00b0",
-          "last_price": "0.7100",
+          "last_price": "0.7600",
           "book": {
-            "yes_bid": 0.73,
+            "yes_bid": 0.75,
             "yes_bid_sz": 2.0,
-            "yes_ask": 0.76,
-            "no_bid_sz_at_ask": 8.0,
-            "yes_spread": 0.03,
-            "no_bid": 0.24,
-            "no_ask": 0.27
+            "yes_ask": 0.77,
+            "no_bid_sz_at_ask": 1.24,
+            "yes_spread": 0.02,
+            "no_bid": 0.23,
+            "no_ask": 0.25
           }
         },
         {
@@ -1072,388 +1128,408 @@
           "title": "61\u00b0 to 62\u00b0",
           "last_price": "0.1300",
           "book": {
-            "yes_bid": 0.09,
-            "yes_bid_sz": 22.17,
+            "yes_bid": 0.1,
+            "yes_bid_sz": 61.75,
             "yes_ask": 0.14,
-            "no_bid_sz_at_ask": 31.01,
-            "yes_spread": 0.05,
+            "no_bid_sz_at_ask": 2.01,
+            "yes_spread": 0.04,
             "no_bid": 0.86,
-            "no_ask": 0.91
+            "no_ask": 0.9
           }
         }
       ]
     },
     "KNYC": {
       "weather": {
-        "obs": {
-          "@context": [
-            "https://geojson.org/geojson-ld/geojson-context.jsonld",
-            {
-              "@version": "1.1",
-              "wx": "https://api.weather.gov/ontology#",
-              "s": "https://schema.org/",
-              "geo": "http://www.opengis.net/ont/geosparql#",
-              "unit": "http://codes.wmo.int/common/unit/",
-              "@vocab": "https://api.weather.gov/ontology#",
-              "geometry": {
-                "@id": "s:GeoCoordinates",
-                "@type": "geo:wktLiteral"
-              },
-              "city": "s:addressLocality",
-              "state": "s:addressRegion",
-              "distance": {
-                "@id": "s:Distance",
-                "@type": "s:QuantitativeValue"
-              },
-              "bearing": {
-                "@type": "s:QuantitativeValue"
-              },
-              "value": {
-                "@id": "s:value"
-              },
-              "unitCode": {
-                "@id": "s:unitCode",
-                "@type": "@id"
-              },
-              "forecastOffice": {
-                "@type": "@id"
-              },
-              "forecastGridData": {
-                "@type": "@id"
-              },
-              "publicZone": {
-                "@type": "@id"
-              },
-              "county": {
-                "@type": "@id"
-              }
-            }
-          ],
-          "id": "https://api.weather.gov/stations/KNYC/observations/2026-12-25T15:51:00+00:00",
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              -73.98,
-              40.77
-            ]
-          },
-          "properties": {
-            "@id": "https://api.weather.gov/stations/KNYC/observations/2026-12-25T15:51:00+00:00",
-            "@type": "wx:ObservationStation",
-            "elevation": {
-              "unitCode": "wmoUnit:m",
-              "value": 27
-            },
-            "station": "https://api.weather.gov/stations/KNYC",
-            "stationId": "KNYC",
-            "stationName": "New York City, Central Park",
-            "provider": "ASOS",
-            "subProvider": "",
-            "timestamp": "2026-12-25T15:51:00+00:00",
-            "rawMessage": "KNYC 251551Z AUTO 28011G25KT 10SM OVC030 02/M04 A2984 RMK AO2 PK WND 27028/1510 SLP095 T00221044",
-            "textDescription": "",
-            "icon": null,
-            "presentWeather": [],
-            "temperature": {
-              "unitCode": "wmoUnit:degC",
-              "value": 2.2,
-              "qualityControl": "V"
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -4.4,
-              "qualityControl": "V"
-            },
-            "windDirection": {
-              "unitCode": "wmoUnit:degree_(angle)",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "windSpeed": {
-              "unitCode": "wmoUnit:km_h-1",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "windGust": {
-              "unitCode": "wmoUnit:km_h-1",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "barometricPressure": {
-              "unitCode": "wmoUnit:Pa",
-              "value": 101050,
-              "qualityControl": "V"
-            },
-            "seaLevelPressure": {
-              "unitCode": "wmoUnit:Pa",
-              "value": 100950,
-              "qualityControl": "V"
-            },
-            "visibility": {
-              "unitCode": "wmoUnit:m",
-              "value": 16090,
-              "qualityControl": "C"
-            },
-            "maxTemperatureLast24Hours": {
-              "unitCode": "wmoUnit:degC",
-              "value": null
-            },
-            "minTemperatureLast24Hours": {
-              "unitCode": "wmoUnit:degC",
-              "value": null
-            },
-            "precipitationLastHour": {
-              "unitCode": "wmoUnit:mm",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "precipitationLast3Hours": {
-              "unitCode": "wmoUnit:mm",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "precipitationLast6Hours": {
-              "unitCode": "wmoUnit:mm",
-              "value": null,
-              "qualityControl": "Z"
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 61.688238382189,
-              "qualityControl": "V"
-            },
-            "windChill": {
-              "unitCode": "wmoUnit:degC",
-              "value": null,
-              "qualityControl": "V"
-            },
-            "heatIndex": {
-              "unitCode": "wmoUnit:degC",
-              "value": null,
-              "qualityControl": "V"
-            },
-            "cloudLayers": []
-          }
+        "station": "KNYC",
+        "timezone": "America/New_York",
+        "obs_latest": {
+          "timestamp_utc": "2026-12-25T15:51:00+00:00",
+          "timestamp_local": "2026-12-25T10:51:00-05:00",
+          "temp_f": 36.0,
+          "text": ""
         },
+        "obs_since_midnight": [
+          {
+            "timestamp_utc": "2026-12-25T05:11:00+00:00",
+            "timestamp_local": "2026-12-25T00:11:00-05:00",
+            "temp_f": 54.0,
+            "text": "Rain and Fog/Mist"
+          },
+          {
+            "timestamp_utc": "2026-12-25T05:28:00+00:00",
+            "timestamp_local": "2026-12-25T00:28:00-05:00",
+            "temp_f": 53.1,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T05:42:00+00:00",
+            "timestamp_local": "2026-12-25T00:42:00-05:00",
+            "temp_f": 52.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T05:51:00+00:00",
+            "timestamp_local": "2026-12-25T00:51:00-05:00",
+            "temp_f": 51.1,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T06:10:00+00:00",
+            "timestamp_local": "2026-12-25T01:10:00-05:00",
+            "temp_f": 51.1,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T06:22:00+00:00",
+            "timestamp_local": "2026-12-25T01:22:00-05:00",
+            "temp_f": 51.1,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T06:29:00+00:00",
+            "timestamp_local": "2026-12-25T01:29:00-05:00",
+            "temp_f": 51.1,
+            "text": "Light Rain"
+          },
+          {
+            "timestamp_utc": "2026-12-25T06:51:00+00:00",
+            "timestamp_local": "2026-12-25T01:51:00-05:00",
+            "temp_f": 50.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T07:07:00+00:00",
+            "timestamp_local": "2026-12-25T02:07:00-05:00",
+            "temp_f": 50.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T07:14:00+00:00",
+            "timestamp_local": "2026-12-25T02:14:00-05:00",
+            "temp_f": 50.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T07:39:00+00:00",
+            "timestamp_local": "2026-12-25T02:39:00-05:00",
+            "temp_f": 48.9,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T07:51:00+00:00",
+            "timestamp_local": "2026-12-25T02:51:00-05:00",
+            "temp_f": 48.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T08:40:00+00:00",
+            "timestamp_local": "2026-12-25T03:40:00-05:00",
+            "temp_f": 46.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T08:51:00+00:00",
+            "timestamp_local": "2026-12-25T03:51:00-05:00",
+            "temp_f": 45.0,
+            "text": "Light Rain and Fog/Mist"
+          },
+          {
+            "timestamp_utc": "2026-12-25T09:13:00+00:00",
+            "timestamp_local": "2026-12-25T04:13:00-05:00",
+            "temp_f": 45.0,
+            "text": "Light Rain"
+          },
+          {
+            "timestamp_utc": "2026-12-25T09:47:00+00:00",
+            "timestamp_local": "2026-12-25T04:47:00-05:00",
+            "temp_f": 44.6,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T09:51:00+00:00",
+            "timestamp_local": "2026-12-25T04:51:00-05:00",
+            "temp_f": 44.1,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T10:29:00+00:00",
+            "timestamp_local": "2026-12-25T05:29:00-05:00",
+            "temp_f": 44.1,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T11:00:00+00:00",
+            "timestamp_local": "2026-12-25T06:00:00-05:00",
+            "temp_f": 42.1,
+            "text": "Cloudy"
+          },
+          {
+            "timestamp_utc": "2026-12-25T11:51:00+00:00",
+            "timestamp_local": "2026-12-25T06:51:00-05:00",
+            "temp_f": 41.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T12:51:00+00:00",
+            "timestamp_local": "2026-12-25T07:51:00-05:00",
+            "temp_f": 41.0,
+            "text": "Cloudy"
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:29:00+00:00",
+            "timestamp_local": "2026-12-25T08:29:00-05:00",
+            "temp_f": 39.9,
+            "text": "Cloudy"
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:40:00+00:00",
+            "timestamp_local": "2026-12-25T08:40:00-05:00",
+            "temp_f": 39.9,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T13:51:00+00:00",
+            "timestamp_local": "2026-12-25T08:51:00-05:00",
+            "temp_f": 39.9,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T14:51:00+00:00",
+            "timestamp_local": "2026-12-25T09:51:00-05:00",
+            "temp_f": 37.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-25T15:51:00+00:00",
+            "timestamp_local": "2026-12-25T10:51:00-05:00",
+            "temp_f": 36.0,
+            "text": ""
+          }
+        ],
+        "running_max_f": 54.0,
+        "running_max_time_local": "2026-12-25 12:11 AM EST",
         "hourly": [
           {
-            "number": 1,
-            "name": "",
-            "startTime": "2026-12-25T11:00:00-05:00",
-            "endTime": "2026-12-25T12:00:00-05:00",
-            "isDaytime": true,
-            "temperature": 39,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 5
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -5.555555555555555
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 50
-            },
-            "windSpeed": "14 mph",
-            "windDirection": "W",
-            "icon": "https://api.weather.gov/icons/land/day/ovc?size=small",
-            "shortForecast": "Cloudy",
-            "detailedForecast": ""
+            "start": "2026-12-25T11:00:00-05:00",
+            "temp_f": 39,
+            "sky": "Cloudy",
+            "wind": "14 mph"
           },
           {
-            "number": 2,
-            "name": "",
-            "startTime": "2026-12-25T12:00:00-05:00",
-            "endTime": "2026-12-25T13:00:00-05:00",
-            "isDaytime": true,
-            "temperature": 39,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 5
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -6.666666666666667
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 46
-            },
-            "windSpeed": "13 mph",
-            "windDirection": "W",
-            "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-            "shortForecast": "Mostly Cloudy",
-            "detailedForecast": ""
+            "start": "2026-12-25T12:00:00-05:00",
+            "temp_f": 39,
+            "sky": "Mostly Cloudy",
+            "wind": "13 mph"
           },
           {
-            "number": 3,
-            "name": "",
-            "startTime": "2026-12-25T13:00:00-05:00",
-            "endTime": "2026-12-25T14:00:00-05:00",
-            "isDaytime": true,
-            "temperature": 38,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 1
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -7.222222222222222
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 46
-            },
-            "windSpeed": "13 mph",
-            "windDirection": "W",
-            "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-            "shortForecast": "Partly Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T13:00:00-05:00",
+            "temp_f": 38,
+            "sky": "Partly Sunny",
+            "wind": "13 mph"
           },
           {
-            "number": 4,
-            "name": "",
-            "startTime": "2026-12-25T14:00:00-05:00",
-            "endTime": "2026-12-25T15:00:00-05:00",
-            "isDaytime": true,
-            "temperature": 37,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 1
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -7.222222222222222
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 48
-            },
-            "windSpeed": "13 mph",
-            "windDirection": "W",
-            "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-            "shortForecast": "Partly Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T14:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Partly Sunny",
+            "wind": "13 mph"
           },
           {
-            "number": 5,
-            "name": "",
-            "startTime": "2026-12-25T15:00:00-05:00",
-            "endTime": "2026-12-25T16:00:00-05:00",
-            "isDaytime": true,
-            "temperature": 36,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 1
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -7.222222222222222
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 50
-            },
-            "windSpeed": "13 mph",
-            "windDirection": "W",
-            "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-            "shortForecast": "Partly Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T15:00:00-05:00",
+            "temp_f": 36,
+            "sky": "Partly Sunny",
+            "wind": "13 mph"
           },
           {
-            "number": 6,
-            "name": "",
-            "startTime": "2026-12-25T16:00:00-05:00",
-            "endTime": "2026-12-25T17:00:00-05:00",
-            "isDaytime": true,
-            "temperature": 36,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 1
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -6.666666666666667
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 52
-            },
-            "windSpeed": "13 mph",
-            "windDirection": "W",
-            "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-            "shortForecast": "Partly Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T16:00:00-05:00",
+            "temp_f": 36,
+            "sky": "Partly Sunny",
+            "wind": "13 mph"
           },
           {
-            "number": 7,
-            "name": "",
-            "startTime": "2026-12-25T17:00:00-05:00",
-            "endTime": "2026-12-25T18:00:00-05:00",
-            "isDaytime": true,
-            "temperature": 36,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 1
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -7.777777777777778
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 47
-            },
-            "windSpeed": "13 mph",
-            "windDirection": "W",
-            "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-            "shortForecast": "Partly Sunny",
-            "detailedForecast": ""
+            "start": "2026-12-25T17:00:00-05:00",
+            "temp_f": 36,
+            "sky": "Partly Sunny",
+            "wind": "13 mph"
           },
           {
-            "number": 8,
-            "name": "",
-            "startTime": "2026-12-25T18:00:00-05:00",
-            "endTime": "2026-12-25T19:00:00-05:00",
-            "isDaytime": false,
-            "temperature": 37,
-            "temperatureUnit": "F",
-            "temperatureTrend": null,
-            "probabilityOfPrecipitation": {
-              "unitCode": "wmoUnit:percent",
-              "value": 1
-            },
-            "dewpoint": {
-              "unitCode": "wmoUnit:degC",
-              "value": -8.88888888888889
-            },
-            "relativeHumidity": {
-              "unitCode": "wmoUnit:percent",
-              "value": 42
-            },
-            "windSpeed": "12 mph",
-            "windDirection": "W",
-            "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
-            "shortForecast": "Partly Cloudy",
-            "detailedForecast": ""
+            "start": "2026-12-25T18:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Partly Cloudy",
+            "wind": "12 mph"
+          },
+          {
+            "start": "2026-12-25T19:00:00-05:00",
+            "temp_f": 38,
+            "sky": "Partly Cloudy",
+            "wind": "12 mph"
+          },
+          {
+            "start": "2026-12-25T20:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Partly Cloudy",
+            "wind": "12 mph"
+          },
+          {
+            "start": "2026-12-25T21:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Partly Cloudy",
+            "wind": "13 mph"
+          },
+          {
+            "start": "2026-12-25T22:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Partly Cloudy",
+            "wind": "13 mph"
+          },
+          {
+            "start": "2026-12-25T23:00:00-05:00",
+            "temp_f": 36,
+            "sky": "Partly Cloudy",
+            "wind": "12 mph"
+          },
+          {
+            "start": "2026-12-26T00:00:00-05:00",
+            "temp_f": 36,
+            "sky": "Mostly Clear",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T01:00:00-05:00",
+            "temp_f": 35,
+            "sky": "Mostly Clear",
+            "wind": "9 mph"
+          },
+          {
+            "start": "2026-12-26T02:00:00-05:00",
+            "temp_f": 34,
+            "sky": "Mostly Clear",
+            "wind": "9 mph"
+          },
+          {
+            "start": "2026-12-26T03:00:00-05:00",
+            "temp_f": 34,
+            "sky": "Mostly Clear",
+            "wind": "8 mph"
+          },
+          {
+            "start": "2026-12-26T04:00:00-05:00",
+            "temp_f": 34,
+            "sky": "Clear",
+            "wind": "8 mph"
+          },
+          {
+            "start": "2026-12-26T05:00:00-05:00",
+            "temp_f": 34,
+            "sky": "Clear",
+            "wind": "8 mph"
+          },
+          {
+            "start": "2026-12-26T06:00:00-05:00",
+            "temp_f": 33,
+            "sky": "Sunny",
+            "wind": "7 mph"
+          },
+          {
+            "start": "2026-12-26T07:00:00-05:00",
+            "temp_f": 33,
+            "sky": "Sunny",
+            "wind": "7 mph"
+          },
+          {
+            "start": "2026-12-26T08:00:00-05:00",
+            "temp_f": 34,
+            "sky": "Sunny",
+            "wind": "7 mph"
+          },
+          {
+            "start": "2026-12-26T09:00:00-05:00",
+            "temp_f": 36,
+            "sky": "Sunny",
+            "wind": "8 mph"
+          },
+          {
+            "start": "2026-12-26T10:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Sunny",
+            "wind": "8 mph"
+          },
+          {
+            "start": "2026-12-26T11:00:00-05:00",
+            "temp_f": 39,
+            "sky": "Sunny",
+            "wind": "8 mph"
+          },
+          {
+            "start": "2026-12-26T12:00:00-05:00",
+            "temp_f": 41,
+            "sky": "Sunny",
+            "wind": "8 mph"
+          },
+          {
+            "start": "2026-12-26T13:00:00-05:00",
+            "temp_f": 43,
+            "sky": "Sunny",
+            "wind": "8 mph"
+          },
+          {
+            "start": "2026-12-26T14:00:00-05:00",
+            "temp_f": 44,
+            "sky": "Partly Sunny",
+            "wind": "8 mph"
+          },
+          {
+            "start": "2026-12-26T15:00:00-05:00",
+            "temp_f": 44,
+            "sky": "Mostly Cloudy",
+            "wind": "8 mph"
+          },
+          {
+            "start": "2026-12-26T16:00:00-05:00",
+            "temp_f": 45,
+            "sky": "Mostly Cloudy",
+            "wind": "7 mph"
+          },
+          {
+            "start": "2026-12-26T17:00:00-05:00",
+            "temp_f": 44,
+            "sky": "Mostly Cloudy",
+            "wind": "7 mph"
+          },
+          {
+            "start": "2026-12-26T18:00:00-05:00",
+            "temp_f": 44,
+            "sky": "Mostly Cloudy",
+            "wind": "6 mph"
+          },
+          {
+            "start": "2026-12-26T19:00:00-05:00",
+            "temp_f": 43,
+            "sky": "Mostly Cloudy",
+            "wind": "6 mph"
+          },
+          {
+            "start": "2026-12-26T20:00:00-05:00",
+            "temp_f": 42,
+            "sky": "Mostly Cloudy",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T21:00:00-05:00",
+            "temp_f": 42,
+            "sky": "Mostly Cloudy",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-26T22:00:00-05:00",
+            "temp_f": 41,
+            "sky": "Mostly Cloudy",
+            "wind": "3 mph"
           }
-        ]
+        ],
+        "forecast_max_f": 39,
+        "forecast_max_time_local": "2026-12-25T11:00:00-05:00",
+        "errors": []
       },
       "markets": [
         {
@@ -1492,7 +1568,7 @@
             "yes_bid": 0.02,
             "yes_bid_sz": 56.0,
             "yes_ask": 0.03,
-            "no_bid_sz_at_ask": 295.0,
+            "no_bid_sz_at_ask": 310.0,
             "yes_spread": 0.01,
             "no_bid": 0.97,
             "no_ask": 0.98
@@ -1520,7 +1596,7 @@
             "yes_bid": 0.4,
             "yes_bid_sz": 61.0,
             "yes_ask": 0.41,
-            "no_bid_sz_at_ask": 14.5,
+            "no_bid_sz_at_ask": 16.7,
             "yes_spread": 0.01,
             "no_bid": 0.59,
             "no_ask": 0.6
@@ -1529,15 +1605,15 @@
         {
           "ticker": "KXHIGHNY-26DEC26-B44.5",
           "title": "44\u00b0 to 45\u00b0",
-          "last_price": "0.0600",
+          "last_price": "0.0800",
           "book": {
-            "yes_bid": 0.04,
-            "yes_bid_sz": 1.0,
-            "yes_ask": 0.05,
-            "no_bid_sz_at_ask": 14.01,
-            "yes_spread": 0.01,
-            "no_bid": 0.95,
-            "no_ask": 0.96
+            "yes_bid": 0.05,
+            "yes_bid_sz": 13.01,
+            "yes_ask": 0.07,
+            "no_bid_sz_at_ask": 30.0,
+            "yes_spread": 0.02,
+            "no_bid": 0.93,
+            "no_ask": 0.95
           }
         },
         {
@@ -1548,7 +1624,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 18841.79,
+            "no_bid_sz_at_ask": 18910.63,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -1562,7 +1638,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 352217.24,
+            "no_bid_sz_at_ask": 352210.49,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -1576,7 +1652,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 2918.67,
+            "no_bid_sz_at_ask": 2890.0,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -1585,29 +1661,29 @@
         {
           "ticker": "KXHIGHNY-26DEC25-B55.5",
           "title": "55\u00b0 to 56\u00b0",
-          "last_price": "0.8400",
+          "last_price": "0.8600",
           "book": {
-            "yes_bid": 0.8,
-            "yes_bid_sz": 36.01,
-            "yes_ask": 0.84,
-            "no_bid_sz_at_ask": 22.99,
-            "yes_spread": 0.04,
-            "no_bid": 0.16,
-            "no_ask": 0.2
+            "yes_bid": 0.86,
+            "yes_bid_sz": 44.37,
+            "yes_ask": 0.89,
+            "no_bid_sz_at_ask": 30.99,
+            "yes_spread": 0.03,
+            "no_bid": 0.11,
+            "no_ask": 0.14
           }
         },
         {
           "ticker": "KXHIGHNY-26DEC25-B53.5",
           "title": "53\u00b0 to 54\u00b0",
-          "last_price": "0.1500",
+          "last_price": "0.1200",
           "book": {
-            "yes_bid": 0.16,
-            "yes_bid_sz": 1.0,
-            "yes_ask": 0.17,
-            "no_bid_sz_at_ask": 6.0,
+            "yes_bid": 0.12,
+            "yes_bid_sz": 21.47,
+            "yes_ask": 0.13,
+            "no_bid_sz_at_ask": 67.01,
             "yes_spread": 0.01,
-            "no_bid": 0.83,
-            "no_ask": 0.84
+            "no_bid": 0.87,
+            "no_ask": 0.88
           }
         },
         {
@@ -1628,15 +1704,6 @@
     }
   },
   "cli_reports": {
-    "KAUS": {
-      "issued_by": "AUS",
-      "issuance_time": "2026-12-25T13:30:00+00:00",
-      "summary_date": "DECEMBER 25 2026",
-      "max_temp_f": 29,
-      "max_time_local": "2:51 AM",
-      "product_url": "https://api.weather.gov/products/f1cf7521-2a95-40bb-b34f-b3049f339b55",
-      "is_preliminary": true
-    },
     "KMDW": {
       "issued_by": "MDW",
       "issuance_time": "2026-12-25T06:47:00+00:00",
@@ -1645,6 +1712,15 @@
       "max_time_local": "12:21 AM",
       "product_url": "https://api.weather.gov/products/8975d081-6c39-490b-bebd-64206683e615",
       "is_preliminary": false
+    },
+    "KAUS": {
+      "issued_by": "AUS",
+      "issuance_time": "2026-12-25T13:30:00+00:00",
+      "summary_date": "DECEMBER 25 2026",
+      "max_temp_f": 29,
+      "max_time_local": "2:51 AM",
+      "product_url": "https://api.weather.gov/products/f1cf7521-2a95-40bb-b34f-b3049f339b55",
+      "is_preliminary": true
     },
     "KNYC": {
       "issued_by": "NYC",
