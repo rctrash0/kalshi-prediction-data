@@ -48,4 +48,11 @@ jobs:
             git commit -m "chore: update board snapshot [skip ci]"
             git push
           fi
+
+      - name: Sync snapshots to Google Sheets
+        if: env.SHEETS_WEBHOOK_URL != '' && env.SHEETS_WEBHOOK_TOKEN != ''
+        env:
+          SHEETS_WEBHOOK_URL: ${{ secrets.SHEETS_WEBHOOK_URL }}
+          SHEETS_WEBHOOK_TOKEN: ${{ secrets.SHEETS_WEBHOOK_TOKEN }}
+        run: python scripts/sync_ledger.py
         
