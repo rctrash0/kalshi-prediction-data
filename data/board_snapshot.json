@@ -1,380 +1,224 @@
 {
-  "captured_utc": "2026-12-25T16:47:14.337921+00:00",
+  "captured_utc": "2026-12-26T12:14:47.419728+00:00",
   "stations": {
     "KMDW": {
       "weather": {
         "station": "KMDW",
         "timezone": "America/Chicago",
         "obs_latest": {
-          "timestamp_utc": "2026-12-25T16:15:00+00:00",
-          "timestamp_local": "2026-12-25T10:15:00-06:00",
-          "temp_f": 26.6,
-          "text": "Mostly Clear and Windy"
+          "timestamp_utc": "2026-12-26T11:35:00+00:00",
+          "timestamp_local": "2026-12-26T05:35:00-06:00",
+          "temp_f": 37.4,
+          "text": "Cloudy"
         },
         "obs_since_midnight": [
           {
-            "timestamp_utc": "2026-12-25T06:53:00+00:00",
-            "timestamp_local": "2026-12-25T00:53:00-06:00",
-            "temp_f": 21.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T07:53:00+00:00",
-            "timestamp_local": "2026-12-25T01:53:00-06:00",
-            "temp_f": 21.9,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T08:00:00+00:00",
-            "timestamp_local": "2026-12-25T02:00:00-06:00",
-            "temp_f": 21.2,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T08:25:00+00:00",
-            "timestamp_local": "2026-12-25T02:25:00-06:00",
-            "temp_f": 21.2,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T08:30:00+00:00",
-            "timestamp_local": "2026-12-25T02:30:00-06:00",
-            "temp_f": 21.2,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T08:53:00+00:00",
-            "timestamp_local": "2026-12-25T02:53:00-06:00",
-            "temp_f": 21.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T09:05:00+00:00",
-            "timestamp_local": "2026-12-25T03:05:00-06:00",
-            "temp_f": 21.2,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T09:10:00+00:00",
-            "timestamp_local": "2026-12-25T03:10:00-06:00",
-            "temp_f": 21.2,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T09:53:00+00:00",
-            "timestamp_local": "2026-12-25T03:53:00-06:00",
-            "temp_f": 21.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T10:05:00+00:00",
-            "timestamp_local": "2026-12-25T04:05:00-06:00",
-            "temp_f": 21.2,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T10:10:00+00:00",
-            "timestamp_local": "2026-12-25T04:10:00-06:00",
-            "temp_f": 21.2,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T10:55:00+00:00",
-            "timestamp_local": "2026-12-25T04:55:00-06:00",
-            "temp_f": 21.2,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T11:50:00+00:00",
-            "timestamp_local": "2026-12-25T05:50:00-06:00",
-            "temp_f": 21.2,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T11:53:00+00:00",
-            "timestamp_local": "2026-12-25T05:53:00-06:00",
-            "temp_f": 19.9,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T11:55:00+00:00",
-            "timestamp_local": "2026-12-25T05:55:00-06:00",
-            "temp_f": 19.4,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T12:53:00+00:00",
-            "timestamp_local": "2026-12-25T06:53:00-06:00",
-            "temp_f": 19.9,
+            "timestamp_utc": "2026-12-26T06:00:00+00:00",
+            "timestamp_local": "2026-12-26T00:00:00-06:00",
+            "temp_f": 35.6,
             "text": "Mostly Clear"
           },
           {
-            "timestamp_utc": "2026-12-25T13:15:00+00:00",
-            "timestamp_local": "2026-12-25T07:15:00-06:00",
-            "temp_f": 19.4,
+            "timestamp_utc": "2026-12-26T06:05:00+00:00",
+            "timestamp_local": "2026-12-26T00:05:00-06:00",
+            "temp_f": 35.6,
             "text": "Mostly Clear"
           },
           {
-            "timestamp_utc": "2026-12-25T13:20:00+00:00",
-            "timestamp_local": "2026-12-25T07:20:00-06:00",
-            "temp_f": 19.4,
+            "timestamp_utc": "2026-12-26T06:10:00+00:00",
+            "timestamp_local": "2026-12-26T00:10:00-06:00",
+            "temp_f": 35.6,
             "text": "Mostly Clear"
           },
           {
-            "timestamp_utc": "2026-12-25T13:45:00+00:00",
-            "timestamp_local": "2026-12-25T07:45:00-06:00",
-            "temp_f": 21.2,
+            "timestamp_utc": "2026-12-26T06:15:00+00:00",
+            "timestamp_local": "2026-12-26T00:15:00-06:00",
+            "temp_f": 35.6,
             "text": "Mostly Clear"
           },
           {
-            "timestamp_utc": "2026-12-25T13:53:00+00:00",
-            "timestamp_local": "2026-12-25T07:53:00-06:00",
-            "temp_f": 21.0,
+            "timestamp_utc": "2026-12-26T06:20:00+00:00",
+            "timestamp_local": "2026-12-26T00:20:00-06:00",
+            "temp_f": 35.6,
+            "text": "Mostly Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-26T06:53:00+00:00",
+            "timestamp_local": "2026-12-26T00:53:00-06:00",
+            "temp_f": 36.0,
             "text": ""
           },
           {
-            "timestamp_utc": "2026-12-25T14:00:00+00:00",
-            "timestamp_local": "2026-12-25T08:00:00-06:00",
-            "temp_f": 21.2,
+            "timestamp_utc": "2026-12-26T07:25:00+00:00",
+            "timestamp_local": "2026-12-26T01:25:00-06:00",
+            "temp_f": 35.6,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T07:30:00+00:00",
+            "timestamp_local": "2026-12-26T01:30:00-06:00",
+            "temp_f": 35.6,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T07:35:00+00:00",
+            "timestamp_local": "2026-12-26T01:35:00-06:00",
+            "temp_f": 35.6,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T07:53:00+00:00",
+            "timestamp_local": "2026-12-26T01:53:00-06:00",
+            "temp_f": 36.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T08:00:00+00:00",
+            "timestamp_local": "2026-12-26T02:00:00-06:00",
+            "temp_f": 37.4,
+            "text": "Partly Cloudy"
+          },
+          {
+            "timestamp_utc": "2026-12-26T08:05:00+00:00",
+            "timestamp_local": "2026-12-26T02:05:00-06:00",
+            "temp_f": 37.4,
+            "text": "Partly Cloudy"
+          },
+          {
+            "timestamp_utc": "2026-12-26T08:53:00+00:00",
+            "timestamp_local": "2026-12-26T02:53:00-06:00",
+            "temp_f": 37.0,
+            "text": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T09:00:00+00:00",
+            "timestamp_local": "2026-12-26T03:00:00-06:00",
+            "temp_f": 35.6,
             "text": "Mostly Clear"
           },
           {
-            "timestamp_utc": "2026-12-25T14:30:00+00:00",
-            "timestamp_local": "2026-12-25T08:30:00-06:00",
-            "temp_f": 21.2,
+            "timestamp_utc": "2026-12-26T09:05:00+00:00",
+            "timestamp_local": "2026-12-26T03:05:00-06:00",
+            "temp_f": 37.4,
             "text": "Mostly Clear"
           },
           {
-            "timestamp_utc": "2026-12-25T14:35:00+00:00",
-            "timestamp_local": "2026-12-25T08:35:00-06:00",
-            "temp_f": 21.2,
+            "timestamp_utc": "2026-12-26T09:10:00+00:00",
+            "timestamp_local": "2026-12-26T03:10:00-06:00",
+            "temp_f": 37.4,
             "text": "Mostly Clear"
           },
           {
-            "timestamp_utc": "2026-12-25T14:53:00+00:00",
-            "timestamp_local": "2026-12-25T08:53:00-06:00",
-            "temp_f": 23.0,
-            "text": "Windy"
-          },
-          {
-            "timestamp_utc": "2026-12-25T15:10:00+00:00",
-            "timestamp_local": "2026-12-25T09:10:00-06:00",
-            "temp_f": 23.0,
+            "timestamp_utc": "2026-12-26T09:15:00+00:00",
+            "timestamp_local": "2026-12-26T03:15:00-06:00",
+            "temp_f": 37.4,
             "text": "Mostly Clear"
           },
           {
-            "timestamp_utc": "2026-12-25T15:15:00+00:00",
-            "timestamp_local": "2026-12-25T09:15:00-06:00",
-            "temp_f": 24.8,
-            "text": "Mostly Clear"
+            "timestamp_utc": "2026-12-26T09:55:00+00:00",
+            "timestamp_local": "2026-12-26T03:55:00-06:00",
+            "temp_f": 37.4,
+            "text": ""
           },
           {
-            "timestamp_utc": "2026-12-25T15:20:00+00:00",
-            "timestamp_local": "2026-12-25T09:20:00-06:00",
-            "temp_f": 24.8,
-            "text": "Mostly Clear"
+            "timestamp_utc": "2026-12-26T10:25:00+00:00",
+            "timestamp_local": "2026-12-26T04:25:00-06:00",
+            "temp_f": 37.4,
+            "text": ""
           },
           {
-            "timestamp_utc": "2026-12-25T15:25:00+00:00",
-            "timestamp_local": "2026-12-25T09:25:00-06:00",
-            "temp_f": 24.8,
-            "text": "Mostly Clear and Windy"
+            "timestamp_utc": "2026-12-26T10:30:00+00:00",
+            "timestamp_local": "2026-12-26T04:30:00-06:00",
+            "temp_f": 37.4,
+            "text": ""
           },
           {
-            "timestamp_utc": "2026-12-25T15:53:00+00:00",
-            "timestamp_local": "2026-12-25T09:53:00-06:00",
-            "temp_f": 25.0,
-            "text": "Windy"
+            "timestamp_utc": "2026-12-26T10:50:00+00:00",
+            "timestamp_local": "2026-12-26T04:50:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy"
           },
           {
-            "timestamp_utc": "2026-12-25T16:05:00+00:00",
-            "timestamp_local": "2026-12-25T10:05:00-06:00",
-            "temp_f": 26.6,
-            "text": "Mostly Clear and Windy"
+            "timestamp_utc": "2026-12-26T10:53:00+00:00",
+            "timestamp_local": "2026-12-26T04:53:00-06:00",
+            "temp_f": 37.0,
+            "text": ""
           },
           {
-            "timestamp_utc": "2026-12-25T16:10:00+00:00",
-            "timestamp_local": "2026-12-25T10:10:00-06:00",
-            "temp_f": 26.6,
-            "text": "Mostly Clear and Windy"
+            "timestamp_utc": "2026-12-26T11:25:00+00:00",
+            "timestamp_local": "2026-12-26T05:25:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy"
           },
           {
-            "timestamp_utc": "2026-12-25T16:15:00+00:00",
-            "timestamp_local": "2026-12-25T10:15:00-06:00",
-            "temp_f": 26.6,
-            "text": "Mostly Clear and Windy"
+            "timestamp_utc": "2026-12-26T11:30:00+00:00",
+            "timestamp_local": "2026-12-26T05:30:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy"
+          },
+          {
+            "timestamp_utc": "2026-12-26T11:35:00+00:00",
+            "timestamp_local": "2026-12-26T05:35:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy"
           }
         ],
-        "running_max_f": 26.6,
-        "running_max_time_local": "2026-12-25 10:15 AM CST",
+        "running_max_f": 37.4,
+        "running_max_time_local": "2026-12-26 05:35 AM CST",
         "hourly": [
           {
-            "start": "2026-12-25T10:00:00-06:00",
-            "temp_f": 25,
-            "sky": "Sunny",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T11:00:00-06:00",
-            "temp_f": 28,
-            "sky": "Sunny",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T12:00:00-06:00",
-            "temp_f": 31,
-            "sky": "Sunny",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T13:00:00-06:00",
-            "temp_f": 33,
-            "sky": "Sunny",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T14:00:00-06:00",
-            "temp_f": 34,
-            "sky": "Sunny",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T15:00:00-06:00",
-            "temp_f": 35,
-            "sky": "Mostly Sunny",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T16:00:00-06:00",
-            "temp_f": 35,
-            "sky": "Partly Sunny",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T17:00:00-06:00",
-            "temp_f": 34,
-            "sky": "Mostly Sunny",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T18:00:00-06:00",
-            "temp_f": 34,
-            "sky": "Mostly Cloudy",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T19:00:00-06:00",
-            "temp_f": 34,
-            "sky": "Partly Cloudy",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T20:00:00-06:00",
-            "temp_f": 34,
-            "sky": "Partly Cloudy",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T21:00:00-06:00",
-            "temp_f": 35,
-            "sky": "Partly Cloudy",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T22:00:00-06:00",
-            "temp_f": 35,
-            "sky": "Partly Cloudy",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T23:00:00-06:00",
-            "temp_f": 35,
-            "sky": "Partly Cloudy",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-26T00:00:00-06:00",
-            "temp_f": 35,
-            "sky": "Mostly Cloudy",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-26T01:00:00-06:00",
-            "temp_f": 36,
-            "sky": "Mostly Cloudy",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-26T02:00:00-06:00",
-            "temp_f": 35,
-            "sky": "Mostly Cloudy",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-26T03:00:00-06:00",
-            "temp_f": 35,
-            "sky": "Mostly Cloudy",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-26T04:00:00-06:00",
-            "temp_f": 34,
-            "sky": "Mostly Cloudy",
-            "wind": "10 mph"
-          },
-          {
             "start": "2026-12-26T05:00:00-06:00",
-            "temp_f": 34,
-            "sky": "Mostly Cloudy",
+            "temp_f": 37,
+            "sky": "Cloudy",
             "wind": "10 mph"
           },
           {
             "start": "2026-12-26T06:00:00-06:00",
-            "temp_f": 34,
-            "sky": "Mostly Cloudy",
+            "temp_f": 36,
+            "sky": "Cloudy",
             "wind": "10 mph"
           },
           {
             "start": "2026-12-26T07:00:00-06:00",
-            "temp_f": 34,
-            "sky": "Mostly Cloudy",
+            "temp_f": 37,
+            "sky": "Cloudy",
             "wind": "10 mph"
           },
           {
             "start": "2026-12-26T08:00:00-06:00",
-            "temp_f": 35,
-            "sky": "Mostly Cloudy",
+            "temp_f": 37,
+            "sky": "Cloudy",
             "wind": "10 mph"
           },
           {
             "start": "2026-12-26T09:00:00-06:00",
-            "temp_f": 37,
-            "sky": "Mostly Cloudy",
+            "temp_f": 38,
+            "sky": "Cloudy",
             "wind": "10 mph"
           },
           {
             "start": "2026-12-26T10:00:00-06:00",
-            "temp_f": 39,
+            "temp_f": 40,
             "sky": "Mostly Cloudy",
             "wind": "10 mph"
           },
           {
             "start": "2026-12-26T11:00:00-06:00",
-            "temp_f": 41,
-            "sky": "Mostly Cloudy",
-            "wind": "10 mph"
-          },
-          {
-            "start": "2026-12-26T12:00:00-06:00",
             "temp_f": 42,
             "sky": "Mostly Cloudy",
             "wind": "10 mph"
           },
           {
-            "start": "2026-12-26T13:00:00-06:00",
-            "temp_f": 43,
+            "start": "2026-12-26T12:00:00-06:00",
+            "temp_f": 44,
             "sky": "Mostly Cloudy",
-            "wind": "5 mph"
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T13:00:00-06:00",
+            "temp_f": 44,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
           },
           {
             "start": "2026-12-26T14:00:00-06:00",
@@ -384,7 +228,7 @@
           },
           {
             "start": "2026-12-26T15:00:00-06:00",
-            "temp_f": 44,
+            "temp_f": 43,
             "sky": "Cloudy",
             "wind": "5 mph"
           },
@@ -402,31 +246,145 @@
           },
           {
             "start": "2026-12-26T18:00:00-06:00",
-            "temp_f": 37,
-            "sky": "Chance Rain",
+            "temp_f": 38,
+            "sky": "Slight Chance Rain",
             "wind": "5 mph"
           },
           {
             "start": "2026-12-26T19:00:00-06:00",
-            "temp_f": 36,
-            "sky": "Chance Rain",
+            "temp_f": 38,
+            "sky": "Slight Chance Rain",
             "wind": "0 mph"
           },
           {
             "start": "2026-12-26T20:00:00-06:00",
-            "temp_f": 36,
-            "sky": "Chance Rain",
+            "temp_f": 38,
+            "sky": "Slight Chance Rain",
             "wind": "0 mph"
           },
           {
             "start": "2026-12-26T21:00:00-06:00",
-            "temp_f": 35,
+            "temp_f": 37,
+            "sky": "Slight Chance Rain And Snow",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-26T22:00:00-06:00",
+            "temp_f": 37,
             "sky": "Chance Rain And Snow",
             "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-26T23:00:00-06:00",
+            "temp_f": 37,
+            "sky": "Chance Rain And Snow",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T00:00:00-06:00",
+            "temp_f": 36,
+            "sky": "Chance Rain And Snow",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T01:00:00-06:00",
+            "temp_f": 36,
+            "sky": "Chance Rain And Snow",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T02:00:00-06:00",
+            "temp_f": 36,
+            "sky": "Chance Rain And Snow",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T03:00:00-06:00",
+            "temp_f": 36,
+            "sky": "Chance Rain And Snow",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T04:00:00-06:00",
+            "temp_f": 36,
+            "sky": "Chance Rain And Snow",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T05:00:00-06:00",
+            "temp_f": 36,
+            "sky": "Chance Rain And Snow",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T06:00:00-06:00",
+            "temp_f": 37,
+            "sky": "Chance Rain And Snow",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T07:00:00-06:00",
+            "temp_f": 37,
+            "sky": "Slight Chance Rain And Snow",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T08:00:00-06:00",
+            "temp_f": 37,
+            "sky": "Mostly Cloudy",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T09:00:00-06:00",
+            "temp_f": 38,
+            "sky": "Cloudy",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T10:00:00-06:00",
+            "temp_f": 39,
+            "sky": "Mostly Cloudy",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T11:00:00-06:00",
+            "temp_f": 41,
+            "sky": "Mostly Cloudy",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T12:00:00-06:00",
+            "temp_f": 43,
+            "sky": "Partly Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T13:00:00-06:00",
+            "temp_f": 43,
+            "sky": "Mostly Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T14:00:00-06:00",
+            "temp_f": 44,
+            "sky": "Mostly Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T15:00:00-06:00",
+            "temp_f": 44,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T16:00:00-06:00",
+            "temp_f": 43,
+            "sky": "Sunny",
+            "wind": "5 mph"
           }
         ],
-        "forecast_max_f": 35,
-        "forecast_max_time_local": "2026-12-25T15:00:00-06:00",
+        "forecast_max_f": 44,
+        "forecast_max_time_local": "2026-12-26T12:00:00-06:00",
         "errors": []
       },
       "markets": [
@@ -438,7 +396,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 879.5,
+            "no_bid_sz_at_ask": 1182.55,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -452,7 +410,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 985.0,
+            "no_bid_sz_at_ask": 515.96,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -461,141 +419,57 @@
         {
           "ticker": "KXHIGHCHI-26DEC26-B47.5",
           "title": "47\u00b0 to 48\u00b0",
-          "last_price": "0.1600",
+          "last_price": "0.0900",
           "book": {
-            "yes_bid": 0.14,
-            "yes_bid_sz": 1.5,
-            "yes_ask": 0.18,
-            "no_bid_sz_at_ask": 44.5,
-            "yes_spread": 0.04,
-            "no_bid": 0.82,
-            "no_ask": 0.86
+            "yes_bid": 0.08,
+            "yes_bid_sz": 14.0,
+            "yes_ask": 0.1,
+            "no_bid_sz_at_ask": 49.0,
+            "yes_spread": 0.02,
+            "no_bid": 0.9,
+            "no_ask": 0.92
           }
         },
         {
           "ticker": "KXHIGHCHI-26DEC26-B45.5",
           "title": "45\u00b0 to 46\u00b0",
-          "last_price": "0.5200",
+          "last_price": "0.4800",
           "book": {
-            "yes_bid": 0.51,
-            "yes_bid_sz": 2.01,
-            "yes_ask": 0.52,
-            "no_bid_sz_at_ask": 29.01,
+            "yes_bid": 0.48,
+            "yes_bid_sz": 11.0,
+            "yes_ask": 0.49,
+            "no_bid_sz_at_ask": 29.0,
             "yes_spread": 0.01,
-            "no_bid": 0.48,
-            "no_ask": 0.49
+            "no_bid": 0.51,
+            "no_ask": 0.52
           }
         },
         {
           "ticker": "KXHIGHCHI-26DEC26-B43.5",
           "title": "43\u00b0 to 44\u00b0",
-          "last_price": "0.2800",
+          "last_price": "0.3400",
           "book": {
-            "yes_bid": 0.28,
-            "yes_bid_sz": 83.61,
-            "yes_ask": 0.29,
-            "no_bid_sz_at_ask": 17.0,
+            "yes_bid": 0.33,
+            "yes_bid_sz": 10.0,
+            "yes_ask": 0.34,
+            "no_bid_sz_at_ask": 20.9,
             "yes_spread": 0.01,
-            "no_bid": 0.71,
-            "no_ask": 0.72
+            "no_bid": 0.66,
+            "no_ask": 0.67
           }
         },
         {
           "ticker": "KXHIGHCHI-26DEC26-B41.5",
           "title": "41\u00b0 to 42\u00b0",
-          "last_price": "0.0400",
+          "last_price": "0.1400",
           "book": {
-            "yes_bid": 0.04,
-            "yes_bid_sz": 111.0,
-            "yes_ask": 0.05,
-            "no_bid_sz_at_ask": 138.05,
-            "yes_spread": 0.01,
-            "no_bid": 0.95,
-            "no_ask": 0.96
-          }
-        },
-        {
-          "ticker": "KXHIGHCHI-26DEC25-T42",
-          "title": "43\u00b0 or above",
-          "last_price": "0.0100",
-          "book": {
-            "yes_bid": null,
-            "yes_bid_sz": 0.0,
-            "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 2722.6,
-            "yes_spread": null,
-            "no_bid": 0.99,
-            "no_ask": null
-          }
-        },
-        {
-          "ticker": "KXHIGHCHI-26DEC25-T35",
-          "title": "34\u00b0 or below",
-          "last_price": "0.0400",
-          "book": {
-            "yes_bid": 0.03,
-            "yes_bid_sz": 92.0,
-            "yes_ask": 0.04,
-            "no_bid_sz_at_ask": 0.84,
-            "yes_spread": 0.01,
-            "no_bid": 0.96,
-            "no_ask": 0.97
-          }
-        },
-        {
-          "ticker": "KXHIGHCHI-26DEC25-B41.5",
-          "title": "41\u00b0 to 42\u00b0",
-          "last_price": "0.0100",
-          "book": {
-            "yes_bid": null,
-            "yes_bid_sz": 0.0,
-            "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 1769.81,
-            "yes_spread": null,
-            "no_bid": 0.99,
-            "no_ask": null
-          }
-        },
-        {
-          "ticker": "KXHIGHCHI-26DEC25-B39.5",
-          "title": "39\u00b0 to 40\u00b0",
-          "last_price": "0.0400",
-          "book": {
-            "yes_bid": 0.02,
-            "yes_bid_sz": 75.0,
-            "yes_ask": 0.03,
-            "no_bid_sz_at_ask": 113.0,
-            "yes_spread": 0.01,
-            "no_bid": 0.97,
-            "no_ask": 0.98
-          }
-        },
-        {
-          "ticker": "KXHIGHCHI-26DEC25-B37.5",
-          "title": "37\u00b0 to 38\u00b0",
-          "last_price": "0.5600",
-          "book": {
-            "yes_bid": 0.54,
-            "yes_bid_sz": 8.0,
-            "yes_ask": 0.57,
+            "yes_bid": 0.07,
+            "yes_bid_sz": 0.01,
+            "yes_ask": 0.09,
             "no_bid_sz_at_ask": 1.0,
-            "yes_spread": 0.03,
-            "no_bid": 0.43,
-            "no_ask": 0.46
-          }
-        },
-        {
-          "ticker": "KXHIGHCHI-26DEC25-B35.5",
-          "title": "35\u00b0 to 36\u00b0",
-          "last_price": "0.3800",
-          "book": {
-            "yes_bid": 0.38,
-            "yes_bid_sz": 17.0,
-            "yes_ask": 0.4,
-            "no_bid_sz_at_ask": 4.0,
             "yes_spread": 0.02,
-            "no_bid": 0.6,
-            "no_ask": 0.62
+            "no_bid": 0.91,
+            "no_ask": 0.93
           }
         }
       ]
@@ -605,308 +479,104 @@
         "station": "KAUS",
         "timezone": "America/Chicago",
         "obs_latest": {
-          "timestamp_utc": "2026-12-25T16:05:00+00:00",
-          "timestamp_local": "2026-12-25T10:05:00-06:00",
-          "temp_f": 48.2,
-          "text": "Clear"
+          "timestamp_utc": "2026-12-26T08:53:00+00:00",
+          "timestamp_local": "2026-12-26T02:53:00-06:00",
+          "temp_f": 37.0,
+          "text": ""
         },
         "obs_since_midnight": [
           {
-            "timestamp_utc": "2026-12-25T06:53:00+00:00",
-            "timestamp_local": "2026-12-25T00:53:00-06:00",
-            "temp_f": 26.1,
+            "timestamp_utc": "2026-12-26T06:20:00+00:00",
+            "timestamp_local": "2026-12-26T00:20:00-06:00",
+            "temp_f": 42.8,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-26T06:53:00+00:00",
+            "timestamp_local": "2026-12-26T00:53:00-06:00",
+            "temp_f": 42.1,
             "text": ""
           },
           {
-            "timestamp_utc": "2026-12-25T07:53:00+00:00",
-            "timestamp_local": "2026-12-25T01:53:00-06:00",
-            "temp_f": 25.0,
+            "timestamp_utc": "2026-12-26T07:25:00+00:00",
+            "timestamp_local": "2026-12-26T01:25:00-06:00",
+            "temp_f": 39.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-26T07:30:00+00:00",
+            "timestamp_local": "2026-12-26T01:30:00-06:00",
+            "temp_f": 39.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-26T07:35:00+00:00",
+            "timestamp_local": "2026-12-26T01:35:00-06:00",
+            "temp_f": 39.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-26T08:00:00+00:00",
+            "timestamp_local": "2026-12-26T02:00:00-06:00",
+            "temp_f": 39.2,
+            "text": "Clear"
+          },
+          {
+            "timestamp_utc": "2026-12-26T08:53:00+00:00",
+            "timestamp_local": "2026-12-26T02:53:00-06:00",
+            "temp_f": 37.0,
             "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T08:53:00+00:00",
-            "timestamp_local": "2026-12-25T02:53:00-06:00",
-            "temp_f": 28.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T09:05:00+00:00",
-            "timestamp_local": "2026-12-25T03:05:00-06:00",
-            "temp_f": 26.6,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T09:10:00+00:00",
-            "timestamp_local": "2026-12-25T03:10:00-06:00",
-            "temp_f": 24.8,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T09:53:00+00:00",
-            "timestamp_local": "2026-12-25T03:53:00-06:00",
-            "temp_f": 23.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T11:45:00+00:00",
-            "timestamp_local": "2026-12-25T05:45:00-06:00",
-            "temp_f": 23.0,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T11:50:00+00:00",
-            "timestamp_local": "2026-12-25T05:50:00-06:00",
-            "temp_f": 23.0,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T11:53:00+00:00",
-            "timestamp_local": "2026-12-25T05:53:00-06:00",
-            "temp_f": 21.9,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T11:55:00+00:00",
-            "timestamp_local": "2026-12-25T05:55:00-06:00",
-            "temp_f": 21.2,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T12:00:00+00:00",
-            "timestamp_local": "2026-12-25T06:00:00-06:00",
-            "temp_f": 23.0,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T12:05:00+00:00",
-            "timestamp_local": "2026-12-25T06:05:00-06:00",
-            "temp_f": 23.0,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T12:53:00+00:00",
-            "timestamp_local": "2026-12-25T06:53:00-06:00",
-            "temp_f": 23.0,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T13:20:00+00:00",
-            "timestamp_local": "2026-12-25T07:20:00-06:00",
-            "temp_f": 21.2,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T13:45:00+00:00",
-            "timestamp_local": "2026-12-25T07:45:00-06:00",
-            "temp_f": 23.0,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T13:50:00+00:00",
-            "timestamp_local": "2026-12-25T07:50:00-06:00",
-            "temp_f": 24.8,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T13:53:00+00:00",
-            "timestamp_local": "2026-12-25T07:53:00-06:00",
-            "temp_f": 25.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T14:53:00+00:00",
-            "timestamp_local": "2026-12-25T08:53:00-06:00",
-            "temp_f": 37.9,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T15:53:00+00:00",
-            "timestamp_local": "2026-12-25T09:53:00-06:00",
-            "temp_f": 48.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T15:55:00+00:00",
-            "timestamp_local": "2026-12-25T09:55:00-06:00",
-            "temp_f": 48.2,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T16:00:00+00:00",
-            "timestamp_local": "2026-12-25T10:00:00-06:00",
-            "temp_f": 48.2,
-            "text": "Clear"
-          },
-          {
-            "timestamp_utc": "2026-12-25T16:05:00+00:00",
-            "timestamp_local": "2026-12-25T10:05:00-06:00",
-            "temp_f": 48.2,
-            "text": "Clear"
           }
         ],
-        "running_max_f": 48.2,
-        "running_max_time_local": "2026-12-25 10:05 AM CST",
+        "running_max_f": 42.8,
+        "running_max_time_local": "2026-12-26 12:20 AM CST",
         "hourly": [
           {
-            "start": "2026-12-25T10:00:00-06:00",
-            "temp_f": 46,
-            "sky": "Sunny",
-            "wind": "10 mph"
-          },
-          {
-            "start": "2026-12-25T11:00:00-06:00",
-            "temp_f": 52,
-            "sky": "Sunny",
-            "wind": "10 mph"
-          },
-          {
-            "start": "2026-12-25T12:00:00-06:00",
-            "temp_f": 56,
-            "sky": "Sunny",
-            "wind": "10 mph"
-          },
-          {
-            "start": "2026-12-25T13:00:00-06:00",
-            "temp_f": 59,
-            "sky": "Sunny",
-            "wind": "10 mph"
-          },
-          {
-            "start": "2026-12-25T14:00:00-06:00",
-            "temp_f": 60,
-            "sky": "Sunny",
-            "wind": "10 mph"
-          },
-          {
-            "start": "2026-12-25T15:00:00-06:00",
-            "temp_f": 61,
-            "sky": "Sunny",
-            "wind": "15 mph"
-          },
-          {
-            "start": "2026-12-25T16:00:00-06:00",
-            "temp_f": 61,
-            "sky": "Sunny",
-            "wind": "10 mph"
-          },
-          {
-            "start": "2026-12-25T17:00:00-06:00",
-            "temp_f": 59,
-            "sky": "Sunny",
-            "wind": "10 mph"
-          },
-          {
-            "start": "2026-12-25T18:00:00-06:00",
-            "temp_f": 55,
-            "sky": "Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-25T19:00:00-06:00",
-            "temp_f": 51,
-            "sky": "Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-25T20:00:00-06:00",
-            "temp_f": 47,
-            "sky": "Mostly Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-25T21:00:00-06:00",
-            "temp_f": 46,
-            "sky": "Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-25T22:00:00-06:00",
-            "temp_f": 45,
-            "sky": "Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-25T23:00:00-06:00",
-            "temp_f": 45,
-            "sky": "Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-26T00:00:00-06:00",
-            "temp_f": 45,
-            "sky": "Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-26T01:00:00-06:00",
-            "temp_f": 43,
-            "sky": "Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-26T02:00:00-06:00",
-            "temp_f": 43,
-            "sky": "Mostly Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-26T03:00:00-06:00",
-            "temp_f": 44,
-            "sky": "Mostly Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-26T04:00:00-06:00",
-            "temp_f": 42,
-            "sky": "Clear",
-            "wind": "5 mph"
-          },
-          {
             "start": "2026-12-26T05:00:00-06:00",
-            "temp_f": 45,
-            "sky": "Clear",
+            "temp_f": 42,
+            "sky": "Mostly Clear",
             "wind": "5 mph"
           },
           {
             "start": "2026-12-26T06:00:00-06:00",
-            "temp_f": 45,
+            "temp_f": 44,
             "sky": "Sunny",
             "wind": "5 mph"
           },
           {
             "start": "2026-12-26T07:00:00-06:00",
-            "temp_f": 45,
-            "sky": "Mostly Sunny",
+            "temp_f": 44,
+            "sky": "Sunny",
             "wind": "5 mph"
           },
           {
             "start": "2026-12-26T08:00:00-06:00",
-            "temp_f": 48,
+            "temp_f": 46,
             "sky": "Mostly Sunny",
             "wind": "5 mph"
           },
           {
             "start": "2026-12-26T09:00:00-06:00",
-            "temp_f": 53,
-            "sky": "Sunny",
-            "wind": "10 mph"
+            "temp_f": 52,
+            "sky": "Mostly Sunny",
+            "wind": "5 mph"
           },
           {
             "start": "2026-12-26T10:00:00-06:00",
-            "temp_f": 59,
-            "sky": "Sunny",
+            "temp_f": 57,
+            "sky": "Mostly Sunny",
             "wind": "10 mph"
           },
           {
             "start": "2026-12-26T11:00:00-06:00",
-            "temp_f": 64,
+            "temp_f": 63,
             "sky": "Sunny",
-            "wind": "10 mph"
+            "wind": "15 mph"
           },
           {
             "start": "2026-12-26T12:00:00-06:00",
-            "temp_f": 69,
-            "sky": "Sunny",
+            "temp_f": 67,
+            "sky": "Mostly Sunny",
             "wind": "15 mph"
           },
           {
@@ -919,53 +589,167 @@
             "start": "2026-12-26T14:00:00-06:00",
             "temp_f": 72,
             "sky": "Sunny",
-            "wind": "10 mph"
+            "wind": "15 mph"
           },
           {
             "start": "2026-12-26T15:00:00-06:00",
-            "temp_f": 73,
+            "temp_f": 72,
             "sky": "Sunny",
-            "wind": "10 mph"
+            "wind": "15 mph"
           },
           {
             "start": "2026-12-26T16:00:00-06:00",
-            "temp_f": 72,
+            "temp_f": 74,
             "sky": "Sunny",
             "wind": "10 mph"
           },
           {
             "start": "2026-12-26T17:00:00-06:00",
-            "temp_f": 70,
+            "temp_f": 71,
             "sky": "Sunny",
             "wind": "5 mph"
           },
           {
             "start": "2026-12-26T18:00:00-06:00",
-            "temp_f": 65,
+            "temp_f": 67,
             "sky": "Clear",
             "wind": "5 mph"
           },
           {
             "start": "2026-12-26T19:00:00-06:00",
-            "temp_f": 59,
+            "temp_f": 64,
             "sky": "Clear",
             "wind": "5 mph"
           },
           {
             "start": "2026-12-26T20:00:00-06:00",
-            "temp_f": 56,
+            "temp_f": 58,
+            "sky": "Mostly Clear",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T21:00:00-06:00",
+            "temp_f": 57,
+            "sky": "Clear",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T22:00:00-06:00",
+            "temp_f": 55,
+            "sky": "Clear",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-26T23:00:00-06:00",
+            "temp_f": 53,
+            "sky": "Clear",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T00:00:00-06:00",
+            "temp_f": 52,
             "sky": "Clear",
             "wind": "5 mph"
           },
           {
-            "start": "2026-12-26T21:00:00-06:00",
-            "temp_f": 55,
+            "start": "2026-12-27T01:00:00-06:00",
+            "temp_f": 50,
             "sky": "Clear",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T02:00:00-06:00",
+            "temp_f": 49,
+            "sky": "Clear",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T03:00:00-06:00",
+            "temp_f": 47,
+            "sky": "Mostly Clear",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T04:00:00-06:00",
+            "temp_f": 46,
+            "sky": "Clear",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T05:00:00-06:00",
+            "temp_f": 45,
+            "sky": "Clear",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T06:00:00-06:00",
+            "temp_f": 44,
+            "sky": "Sunny",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T07:00:00-06:00",
+            "temp_f": 43,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T08:00:00-06:00",
+            "temp_f": 43,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T09:00:00-06:00",
+            "temp_f": 48,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T10:00:00-06:00",
+            "temp_f": 52,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T11:00:00-06:00",
+            "temp_f": 55,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T12:00:00-06:00",
+            "temp_f": 59,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T13:00:00-06:00",
+            "temp_f": 61,
+            "sky": "Sunny",
+            "wind": "10 mph"
+          },
+          {
+            "start": "2026-12-27T14:00:00-06:00",
+            "temp_f": 62,
+            "sky": "Sunny",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T15:00:00-06:00",
+            "temp_f": 63,
+            "sky": "Sunny",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T16:00:00-06:00",
+            "temp_f": 62,
+            "sky": "Sunny",
             "wind": "5 mph"
           }
         ],
-        "forecast_max_f": 61,
-        "forecast_max_time_local": "2026-12-25T15:00:00-06:00",
+        "forecast_max_f": 74,
+        "forecast_max_time_local": "2026-12-26T16:00:00-06:00",
         "errors": []
       },
       "markets": [
@@ -977,7 +761,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 881.0,
+            "no_bid_sz_at_ask": 1051.25,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -988,55 +772,55 @@
           "title": "70\u00b0 or below",
           "last_price": "0.0100",
           "book": {
-            "yes_bid": 0.01,
-            "yes_bid_sz": 174.0,
-            "yes_ask": 0.02,
-            "no_bid_sz_at_ask": 45.01,
-            "yes_spread": 0.01,
-            "no_bid": 0.98,
-            "no_ask": 0.99
+            "yes_bid": null,
+            "yes_bid_sz": 0.0,
+            "yes_ask": 0.01,
+            "no_bid_sz_at_ask": 502.74,
+            "yes_spread": null,
+            "no_bid": 0.99,
+            "no_ask": null
           }
         },
         {
           "ticker": "KXHIGHAUS-26DEC26-B77.5",
           "title": "77\u00b0 to 78\u00b0",
-          "last_price": "0.1200",
+          "last_price": "0.1100",
           "book": {
-            "yes_bid": 0.12,
-            "yes_bid_sz": 33.0,
-            "yes_ask": 0.16,
-            "no_bid_sz_at_ask": 17.0,
-            "yes_spread": 0.04,
-            "no_bid": 0.84,
-            "no_ask": 0.88
+            "yes_bid": 0.11,
+            "yes_bid_sz": 262.0,
+            "yes_ask": 0.12,
+            "no_bid_sz_at_ask": 5.17,
+            "yes_spread": 0.01,
+            "no_bid": 0.88,
+            "no_ask": 0.89
           }
         },
         {
           "ticker": "KXHIGHAUS-26DEC26-B75.5",
           "title": "75\u00b0 to 76\u00b0",
-          "last_price": "0.5800",
+          "last_price": "0.6500",
           "book": {
-            "yes_bid": 0.58,
-            "yes_bid_sz": 70.01,
-            "yes_ask": 0.59,
-            "no_bid_sz_at_ask": 10.01,
+            "yes_bid": 0.63,
+            "yes_bid_sz": 81.0,
+            "yes_ask": 0.64,
+            "no_bid_sz_at_ask": 31.0,
             "yes_spread": 0.01,
-            "no_bid": 0.41,
-            "no_ask": 0.42
+            "no_bid": 0.36,
+            "no_ask": 0.37
           }
         },
         {
           "ticker": "KXHIGHAUS-26DEC26-B73.5",
           "title": "73\u00b0 to 74\u00b0",
-          "last_price": "0.2700",
+          "last_price": "0.1800",
           "book": {
-            "yes_bid": 0.27,
-            "yes_bid_sz": 0.01,
-            "yes_ask": 0.29,
-            "no_bid_sz_at_ask": 10.0,
+            "yes_bid": 0.19,
+            "yes_bid_sz": 10.0,
+            "yes_ask": 0.21,
+            "no_bid_sz_at_ask": 104.53,
             "yes_spread": 0.02,
-            "no_bid": 0.71,
-            "no_ask": 0.73
+            "no_bid": 0.79,
+            "no_ask": 0.81
           }
         },
         {
@@ -1045,96 +829,12 @@
           "last_price": "0.0500",
           "book": {
             "yes_bid": 0.04,
-            "yes_bid_sz": 3.0,
+            "yes_bid_sz": 264.78,
             "yes_ask": 0.05,
-            "no_bid_sz_at_ask": 6.0,
+            "no_bid_sz_at_ask": 170.12,
             "yes_spread": 0.01,
             "no_bid": 0.95,
             "no_ask": 0.96
-          }
-        },
-        {
-          "ticker": "KXHIGHAUS-26DEC25-T68",
-          "title": "69\u00b0 or above",
-          "last_price": "0.0100",
-          "book": {
-            "yes_bid": null,
-            "yes_bid_sz": 0.0,
-            "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 1585.21,
-            "yes_spread": null,
-            "no_bid": 0.99,
-            "no_ask": null
-          }
-        },
-        {
-          "ticker": "KXHIGHAUS-26DEC25-T61",
-          "title": "60\u00b0 or below",
-          "last_price": "0.0300",
-          "book": {
-            "yes_bid": 0.01,
-            "yes_bid_sz": 1106.01,
-            "yes_ask": 0.02,
-            "no_bid_sz_at_ask": 1.0,
-            "yes_spread": 0.01,
-            "no_bid": 0.98,
-            "no_ask": 0.99
-          }
-        },
-        {
-          "ticker": "KXHIGHAUS-26DEC25-B67.5",
-          "title": "67\u00b0 to 68\u00b0",
-          "last_price": "0.0100",
-          "book": {
-            "yes_bid": null,
-            "yes_bid_sz": 0.0,
-            "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 832.59,
-            "yes_spread": null,
-            "no_bid": 0.99,
-            "no_ask": null
-          }
-        },
-        {
-          "ticker": "KXHIGHAUS-26DEC25-B65.5",
-          "title": "65\u00b0 to 66\u00b0",
-          "last_price": "0.1200",
-          "book": {
-            "yes_bid": 0.08,
-            "yes_bid_sz": 14.0,
-            "yes_ask": 0.09,
-            "no_bid_sz_at_ask": 1.0,
-            "yes_spread": 0.01,
-            "no_bid": 0.91,
-            "no_ask": 0.92
-          }
-        },
-        {
-          "ticker": "KXHIGHAUS-26DEC25-B63.5",
-          "title": "63\u00b0 to 64\u00b0",
-          "last_price": "0.7600",
-          "book": {
-            "yes_bid": 0.75,
-            "yes_bid_sz": 2.0,
-            "yes_ask": 0.77,
-            "no_bid_sz_at_ask": 1.24,
-            "yes_spread": 0.02,
-            "no_bid": 0.23,
-            "no_ask": 0.25
-          }
-        },
-        {
-          "ticker": "KXHIGHAUS-26DEC25-B61.5",
-          "title": "61\u00b0 to 62\u00b0",
-          "last_price": "0.1300",
-          "book": {
-            "yes_bid": 0.1,
-            "yes_bid_sz": 61.75,
-            "yes_ask": 0.14,
-            "no_bid_sz_at_ask": 2.01,
-            "yes_spread": 0.04,
-            "no_bid": 0.86,
-            "no_ask": 0.9
           }
         }
       ]
@@ -1144,350 +844,110 @@
         "station": "KNYC",
         "timezone": "America/New_York",
         "obs_latest": {
-          "timestamp_utc": "2026-12-25T15:51:00+00:00",
-          "timestamp_local": "2026-12-25T10:51:00-05:00",
-          "temp_f": 36.0,
+          "timestamp_utc": "2026-12-26T10:51:00+00:00",
+          "timestamp_local": "2026-12-26T05:51:00-05:00",
+          "temp_f": 34.0,
           "text": ""
         },
         "obs_since_midnight": [
           {
-            "timestamp_utc": "2026-12-25T05:11:00+00:00",
-            "timestamp_local": "2026-12-25T00:11:00-05:00",
-            "temp_f": 54.0,
-            "text": "Rain and Fog/Mist"
-          },
-          {
-            "timestamp_utc": "2026-12-25T05:28:00+00:00",
-            "timestamp_local": "2026-12-25T00:28:00-05:00",
-            "temp_f": 53.1,
+            "timestamp_utc": "2026-12-26T05:51:00+00:00",
+            "timestamp_local": "2026-12-26T00:51:00-05:00",
+            "temp_f": 35.1,
             "text": ""
           },
           {
-            "timestamp_utc": "2026-12-25T05:42:00+00:00",
-            "timestamp_local": "2026-12-25T00:42:00-05:00",
-            "temp_f": 52.0,
+            "timestamp_utc": "2026-12-26T06:51:00+00:00",
+            "timestamp_local": "2026-12-26T01:51:00-05:00",
+            "temp_f": 35.1,
             "text": ""
           },
           {
-            "timestamp_utc": "2026-12-25T05:51:00+00:00",
-            "timestamp_local": "2026-12-25T00:51:00-05:00",
-            "temp_f": 51.1,
+            "timestamp_utc": "2026-12-26T07:51:00+00:00",
+            "timestamp_local": "2026-12-26T02:51:00-05:00",
+            "temp_f": 35.1,
             "text": ""
           },
           {
-            "timestamp_utc": "2026-12-25T06:10:00+00:00",
-            "timestamp_local": "2026-12-25T01:10:00-05:00",
-            "temp_f": 51.1,
+            "timestamp_utc": "2026-12-26T08:51:00+00:00",
+            "timestamp_local": "2026-12-26T03:51:00-05:00",
+            "temp_f": 34.0,
             "text": ""
           },
           {
-            "timestamp_utc": "2026-12-25T06:22:00+00:00",
-            "timestamp_local": "2026-12-25T01:22:00-05:00",
-            "temp_f": 51.1,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T06:29:00+00:00",
-            "timestamp_local": "2026-12-25T01:29:00-05:00",
-            "temp_f": 51.1,
-            "text": "Light Rain"
-          },
-          {
-            "timestamp_utc": "2026-12-25T06:51:00+00:00",
-            "timestamp_local": "2026-12-25T01:51:00-05:00",
-            "temp_f": 50.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T07:07:00+00:00",
-            "timestamp_local": "2026-12-25T02:07:00-05:00",
-            "temp_f": 50.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T07:14:00+00:00",
-            "timestamp_local": "2026-12-25T02:14:00-05:00",
-            "temp_f": 50.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T07:39:00+00:00",
-            "timestamp_local": "2026-12-25T02:39:00-05:00",
-            "temp_f": 48.9,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T07:51:00+00:00",
-            "timestamp_local": "2026-12-25T02:51:00-05:00",
-            "temp_f": 48.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T08:40:00+00:00",
-            "timestamp_local": "2026-12-25T03:40:00-05:00",
-            "temp_f": 46.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T08:51:00+00:00",
-            "timestamp_local": "2026-12-25T03:51:00-05:00",
-            "temp_f": 45.0,
-            "text": "Light Rain and Fog/Mist"
-          },
-          {
-            "timestamp_utc": "2026-12-25T09:13:00+00:00",
-            "timestamp_local": "2026-12-25T04:13:00-05:00",
-            "temp_f": 45.0,
-            "text": "Light Rain"
-          },
-          {
-            "timestamp_utc": "2026-12-25T09:47:00+00:00",
-            "timestamp_local": "2026-12-25T04:47:00-05:00",
-            "temp_f": 44.6,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T09:51:00+00:00",
-            "timestamp_local": "2026-12-25T04:51:00-05:00",
-            "temp_f": 44.1,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T10:29:00+00:00",
-            "timestamp_local": "2026-12-25T05:29:00-05:00",
-            "temp_f": 44.1,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T11:00:00+00:00",
-            "timestamp_local": "2026-12-25T06:00:00-05:00",
-            "temp_f": 42.1,
-            "text": "Cloudy"
-          },
-          {
-            "timestamp_utc": "2026-12-25T11:51:00+00:00",
-            "timestamp_local": "2026-12-25T06:51:00-05:00",
-            "temp_f": 41.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T12:51:00+00:00",
-            "timestamp_local": "2026-12-25T07:51:00-05:00",
-            "temp_f": 41.0,
-            "text": "Cloudy"
-          },
-          {
-            "timestamp_utc": "2026-12-25T13:29:00+00:00",
-            "timestamp_local": "2026-12-25T08:29:00-05:00",
-            "temp_f": 39.9,
-            "text": "Cloudy"
-          },
-          {
-            "timestamp_utc": "2026-12-25T13:40:00+00:00",
-            "timestamp_local": "2026-12-25T08:40:00-05:00",
-            "temp_f": 39.9,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T13:51:00+00:00",
-            "timestamp_local": "2026-12-25T08:51:00-05:00",
-            "temp_f": 39.9,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T14:51:00+00:00",
-            "timestamp_local": "2026-12-25T09:51:00-05:00",
-            "temp_f": 37.0,
-            "text": ""
-          },
-          {
-            "timestamp_utc": "2026-12-25T15:51:00+00:00",
-            "timestamp_local": "2026-12-25T10:51:00-05:00",
-            "temp_f": 36.0,
+            "timestamp_utc": "2026-12-26T10:51:00+00:00",
+            "timestamp_local": "2026-12-26T05:51:00-05:00",
+            "temp_f": 34.0,
             "text": ""
           }
         ],
-        "running_max_f": 54.0,
-        "running_max_time_local": "2026-12-25 12:11 AM EST",
+        "running_max_f": 35.1,
+        "running_max_time_local": "2026-12-26 02:51 AM EST",
         "hourly": [
           {
-            "start": "2026-12-25T11:00:00-05:00",
-            "temp_f": 39,
-            "sky": "Cloudy",
-            "wind": "14 mph"
-          },
-          {
-            "start": "2026-12-25T12:00:00-05:00",
-            "temp_f": 39,
-            "sky": "Mostly Cloudy",
-            "wind": "13 mph"
-          },
-          {
-            "start": "2026-12-25T13:00:00-05:00",
-            "temp_f": 38,
-            "sky": "Partly Sunny",
-            "wind": "13 mph"
-          },
-          {
-            "start": "2026-12-25T14:00:00-05:00",
-            "temp_f": 37,
-            "sky": "Partly Sunny",
-            "wind": "13 mph"
-          },
-          {
-            "start": "2026-12-25T15:00:00-05:00",
-            "temp_f": 36,
-            "sky": "Partly Sunny",
-            "wind": "13 mph"
-          },
-          {
-            "start": "2026-12-25T16:00:00-05:00",
-            "temp_f": 36,
-            "sky": "Partly Sunny",
-            "wind": "13 mph"
-          },
-          {
-            "start": "2026-12-25T17:00:00-05:00",
-            "temp_f": 36,
-            "sky": "Partly Sunny",
-            "wind": "13 mph"
-          },
-          {
-            "start": "2026-12-25T18:00:00-05:00",
-            "temp_f": 37,
-            "sky": "Partly Cloudy",
-            "wind": "12 mph"
-          },
-          {
-            "start": "2026-12-25T19:00:00-05:00",
-            "temp_f": 38,
-            "sky": "Partly Cloudy",
-            "wind": "12 mph"
-          },
-          {
-            "start": "2026-12-25T20:00:00-05:00",
-            "temp_f": 37,
-            "sky": "Partly Cloudy",
-            "wind": "12 mph"
-          },
-          {
-            "start": "2026-12-25T21:00:00-05:00",
-            "temp_f": 37,
-            "sky": "Partly Cloudy",
-            "wind": "13 mph"
-          },
-          {
-            "start": "2026-12-25T22:00:00-05:00",
-            "temp_f": 37,
-            "sky": "Partly Cloudy",
-            "wind": "13 mph"
-          },
-          {
-            "start": "2026-12-25T23:00:00-05:00",
-            "temp_f": 36,
-            "sky": "Partly Cloudy",
-            "wind": "12 mph"
-          },
-          {
-            "start": "2026-12-26T00:00:00-05:00",
-            "temp_f": 36,
-            "sky": "Mostly Clear",
-            "wind": "10 mph"
-          },
-          {
-            "start": "2026-12-26T01:00:00-05:00",
-            "temp_f": 35,
-            "sky": "Mostly Clear",
-            "wind": "9 mph"
-          },
-          {
-            "start": "2026-12-26T02:00:00-05:00",
-            "temp_f": 34,
-            "sky": "Mostly Clear",
-            "wind": "9 mph"
-          },
-          {
-            "start": "2026-12-26T03:00:00-05:00",
-            "temp_f": 34,
-            "sky": "Mostly Clear",
-            "wind": "8 mph"
-          },
-          {
-            "start": "2026-12-26T04:00:00-05:00",
-            "temp_f": 34,
-            "sky": "Clear",
-            "wind": "8 mph"
-          },
-          {
-            "start": "2026-12-26T05:00:00-05:00",
-            "temp_f": 34,
-            "sky": "Clear",
-            "wind": "8 mph"
-          },
-          {
             "start": "2026-12-26T06:00:00-05:00",
-            "temp_f": 33,
+            "temp_f": 34,
             "sky": "Sunny",
             "wind": "7 mph"
           },
           {
             "start": "2026-12-26T07:00:00-05:00",
-            "temp_f": 33,
-            "sky": "Sunny",
-            "wind": "7 mph"
-          },
-          {
-            "start": "2026-12-26T08:00:00-05:00",
             "temp_f": 34,
             "sky": "Sunny",
             "wind": "7 mph"
           },
           {
-            "start": "2026-12-26T09:00:00-05:00",
-            "temp_f": 36,
+            "start": "2026-12-26T08:00:00-05:00",
+            "temp_f": 35,
             "sky": "Sunny",
-            "wind": "8 mph"
+            "wind": "7 mph"
+          },
+          {
+            "start": "2026-12-26T09:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Sunny",
+            "wind": "7 mph"
           },
           {
             "start": "2026-12-26T10:00:00-05:00",
-            "temp_f": 37,
+            "temp_f": 38,
             "sky": "Sunny",
             "wind": "8 mph"
           },
           {
             "start": "2026-12-26T11:00:00-05:00",
-            "temp_f": 39,
+            "temp_f": 40,
             "sky": "Sunny",
             "wind": "8 mph"
           },
           {
             "start": "2026-12-26T12:00:00-05:00",
-            "temp_f": 41,
+            "temp_f": 42,
             "sky": "Sunny",
-            "wind": "8 mph"
+            "wind": "9 mph"
           },
           {
             "start": "2026-12-26T13:00:00-05:00",
             "temp_f": 43,
-            "sky": "Sunny",
+            "sky": "Mostly Sunny",
             "wind": "8 mph"
           },
           {
             "start": "2026-12-26T14:00:00-05:00",
-            "temp_f": 44,
+            "temp_f": 45,
             "sky": "Partly Sunny",
             "wind": "8 mph"
           },
           {
             "start": "2026-12-26T15:00:00-05:00",
-            "temp_f": 44,
-            "sky": "Mostly Cloudy",
+            "temp_f": 45,
+            "sky": "Partly Sunny",
             "wind": "8 mph"
           },
           {
             "start": "2026-12-26T16:00:00-05:00",
             "temp_f": 45,
-            "sky": "Mostly Cloudy",
+            "sky": "Partly Sunny",
             "wind": "7 mph"
           },
           {
@@ -1511,24 +971,138 @@
           {
             "start": "2026-12-26T20:00:00-05:00",
             "temp_f": 42,
-            "sky": "Mostly Cloudy",
+            "sky": "Partly Cloudy",
             "wind": "5 mph"
           },
           {
             "start": "2026-12-26T21:00:00-05:00",
-            "temp_f": 42,
-            "sky": "Mostly Cloudy",
-            "wind": "5 mph"
+            "temp_f": 41,
+            "sky": "Partly Cloudy",
+            "wind": "3 mph"
           },
           {
             "start": "2026-12-26T22:00:00-05:00",
             "temp_f": 41,
-            "sky": "Mostly Cloudy",
+            "sky": "Partly Cloudy",
             "wind": "3 mph"
+          },
+          {
+            "start": "2026-12-26T23:00:00-05:00",
+            "temp_f": 40,
+            "sky": "Mostly Clear",
+            "wind": "2 mph"
+          },
+          {
+            "start": "2026-12-27T00:00:00-05:00",
+            "temp_f": 39,
+            "sky": "Mostly Clear",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T01:00:00-05:00",
+            "temp_f": 39,
+            "sky": "Partly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T02:00:00-05:00",
+            "temp_f": 38,
+            "sky": "Partly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T03:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Partly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T04:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Mostly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T05:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Mostly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T06:00:00-05:00",
+            "temp_f": 36,
+            "sky": "Partly Sunny",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T07:00:00-05:00",
+            "temp_f": 36,
+            "sky": "Mostly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T08:00:00-05:00",
+            "temp_f": 37,
+            "sky": "Mostly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T09:00:00-05:00",
+            "temp_f": 41,
+            "sky": "Mostly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T10:00:00-05:00",
+            "temp_f": 42,
+            "sky": "Mostly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T11:00:00-05:00",
+            "temp_f": 43,
+            "sky": "Mostly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T12:00:00-05:00",
+            "temp_f": 45,
+            "sky": "Mostly Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T13:00:00-05:00",
+            "temp_f": 46,
+            "sky": "Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T14:00:00-05:00",
+            "temp_f": 46,
+            "sky": "Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T15:00:00-05:00",
+            "temp_f": 46,
+            "sky": "Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T16:00:00-05:00",
+            "temp_f": 46,
+            "sky": "Cloudy",
+            "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T17:00:00-05:00",
+            "temp_f": 46,
+            "sky": "Cloudy",
+            "wind": "0 mph"
           }
         ],
-        "forecast_max_f": 39,
-        "forecast_max_time_local": "2026-12-25T11:00:00-05:00",
+        "forecast_max_f": 45,
+        "forecast_max_time_local": "2026-12-26T14:00:00-05:00",
         "errors": []
       },
       "markets": [
@@ -1540,7 +1114,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 2304.0,
+            "no_bid_sz_at_ask": 4469.05,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -1554,7 +1128,7 @@
             "yes_bid": null,
             "yes_bid_sz": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 1035.0,
+            "no_bid_sz_at_ask": 656.0,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -1563,141 +1137,57 @@
         {
           "ticker": "KXHIGHNY-26DEC26-B50.5",
           "title": "50\u00b0 to 51\u00b0",
-          "last_price": "0.0000",
+          "last_price": "0.0100",
           "book": {
-            "yes_bid": 0.02,
-            "yes_bid_sz": 56.0,
-            "yes_ask": 0.03,
-            "no_bid_sz_at_ask": 310.0,
+            "yes_bid": 0.01,
+            "yes_bid_sz": 405.8,
+            "yes_ask": 0.02,
+            "no_bid_sz_at_ask": 483.42,
             "yes_spread": 0.01,
-            "no_bid": 0.97,
-            "no_ask": 0.98
+            "no_bid": 0.98,
+            "no_ask": 0.99
           }
         },
         {
           "ticker": "KXHIGHNY-26DEC26-B48.5",
           "title": "48\u00b0 to 49\u00b0",
-          "last_price": "0.5200",
+          "last_price": "0.1800",
           "book": {
-            "yes_bid": 0.52,
-            "yes_bid_sz": 3.01,
-            "yes_ask": 0.53,
-            "no_bid_sz_at_ask": 24.01,
+            "yes_bid": 0.17,
+            "yes_bid_sz": 54.36,
+            "yes_ask": 0.18,
+            "no_bid_sz_at_ask": 7.0,
             "yes_spread": 0.01,
-            "no_bid": 0.47,
-            "no_ask": 0.48
+            "no_bid": 0.82,
+            "no_ask": 0.83
           }
         },
         {
           "ticker": "KXHIGHNY-26DEC26-B46.5",
           "title": "46\u00b0 to 47\u00b0",
-          "last_price": "0.4000",
+          "last_price": "0.6900",
           "book": {
-            "yes_bid": 0.4,
-            "yes_bid_sz": 61.0,
-            "yes_ask": 0.41,
-            "no_bid_sz_at_ask": 16.7,
+            "yes_bid": 0.68,
+            "yes_bid_sz": 8.0,
+            "yes_ask": 0.69,
+            "no_bid_sz_at_ask": 1.0,
             "yes_spread": 0.01,
-            "no_bid": 0.59,
-            "no_ask": 0.6
+            "no_bid": 0.31,
+            "no_ask": 0.32
           }
         },
         {
           "ticker": "KXHIGHNY-26DEC26-B44.5",
           "title": "44\u00b0 to 45\u00b0",
-          "last_price": "0.0800",
-          "book": {
-            "yes_bid": 0.05,
-            "yes_bid_sz": 13.01,
-            "yes_ask": 0.07,
-            "no_bid_sz_at_ask": 30.0,
-            "yes_spread": 0.02,
-            "no_bid": 0.93,
-            "no_ask": 0.95
-          }
-        },
-        {
-          "ticker": "KXHIGHNY-26DEC25-T58",
-          "title": "59\u00b0 or above",
-          "last_price": "0.0100",
-          "book": {
-            "yes_bid": null,
-            "yes_bid_sz": 0.0,
-            "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 18910.63,
-            "yes_spread": null,
-            "no_bid": 0.99,
-            "no_ask": null
-          }
-        },
-        {
-          "ticker": "KXHIGHNY-26DEC25-T51",
-          "title": "50\u00b0 or below",
-          "last_price": "0.0100",
-          "book": {
-            "yes_bid": null,
-            "yes_bid_sz": 0.0,
-            "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 352210.49,
-            "yes_spread": null,
-            "no_bid": 0.99,
-            "no_ask": null
-          }
-        },
-        {
-          "ticker": "KXHIGHNY-26DEC25-B57.5",
-          "title": "57\u00b0 to 58\u00b0",
-          "last_price": "0.0100",
-          "book": {
-            "yes_bid": null,
-            "yes_bid_sz": 0.0,
-            "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 2890.0,
-            "yes_spread": null,
-            "no_bid": 0.99,
-            "no_ask": null
-          }
-        },
-        {
-          "ticker": "KXHIGHNY-26DEC25-B55.5",
-          "title": "55\u00b0 to 56\u00b0",
-          "last_price": "0.8600",
-          "book": {
-            "yes_bid": 0.86,
-            "yes_bid_sz": 44.37,
-            "yes_ask": 0.89,
-            "no_bid_sz_at_ask": 30.99,
-            "yes_spread": 0.03,
-            "no_bid": 0.11,
-            "no_ask": 0.14
-          }
-        },
-        {
-          "ticker": "KXHIGHNY-26DEC25-B53.5",
-          "title": "53\u00b0 to 54\u00b0",
           "last_price": "0.1200",
           "book": {
             "yes_bid": 0.12,
-            "yes_bid_sz": 21.47,
+            "yes_bid_sz": 43.0,
             "yes_ask": 0.13,
-            "no_bid_sz_at_ask": 67.01,
+            "no_bid_sz_at_ask": 20.0,
             "yes_spread": 0.01,
             "no_bid": 0.87,
             "no_ask": 0.88
-          }
-        },
-        {
-          "ticker": "KXHIGHNY-26DEC25-B51.5",
-          "title": "51\u00b0 to 52\u00b0",
-          "last_price": "0.0100",
-          "book": {
-            "yes_bid": null,
-            "yes_bid_sz": 0.0,
-            "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 361918.42,
-            "yes_spread": null,
-            "no_bid": 0.99,
-            "no_ask": null
           }
         }
       ]
@@ -1706,29 +1196,29 @@
   "cli_reports": {
     "KMDW": {
       "issued_by": "MDW",
-      "issuance_time": "2026-12-25T06:47:00+00:00",
-      "summary_date": "DECEMBER 24 2026",
-      "max_temp_f": 27,
-      "max_time_local": "12:21 AM",
-      "product_url": "https://api.weather.gov/products/8975d081-6c39-490b-bebd-64206683e615",
+      "issuance_time": "2026-12-26T06:33:00+00:00",
+      "summary_date": "DECEMBER 25 2026",
+      "max_temp_f": 36,
+      "max_time_local": "11:59 PM",
+      "product_url": "https://api.weather.gov/products/2b234978-1034-47a5-901a-3ce7a6896013",
       "is_preliminary": false
     },
     "KAUS": {
       "issued_by": "AUS",
-      "issuance_time": "2026-12-25T13:30:00+00:00",
+      "issuance_time": "2026-12-26T07:23:00+00:00",
       "summary_date": "DECEMBER 25 2026",
-      "max_temp_f": 29,
-      "max_time_local": "2:51 AM",
-      "product_url": "https://api.weather.gov/products/f1cf7521-2a95-40bb-b34f-b3049f339b55",
-      "is_preliminary": true
+      "max_temp_f": 64,
+      "max_time_local": "3:07 PM",
+      "product_url": "https://api.weather.gov/products/714c8219-79c8-43b7-8de3-66f6fa4c1fcf",
+      "is_preliminary": false
     },
     "KNYC": {
       "issued_by": "NYC",
-      "issuance_time": "2026-12-25T06:23:00+00:00",
-      "summary_date": "DECEMBER 24 2026",
-      "max_temp_f": 65,
-      "max_time_local": "232 PM",
-      "product_url": "https://api.weather.gov/products/0cff1f62-9cc0-4fdc-a413-fd7a5aeb0456",
+      "issuance_time": "2026-12-26T06:47:00+00:00",
+      "summary_date": "DECEMBER 25 2026",
+      "max_temp_f": 55,
+      "max_time_local": "1200 AM",
+      "product_url": "https://api.weather.gov/products/34b3ef77-fd9f-4a18-8a5e-38b6b11422a4",
       "is_preliminary": false
     }
   }
