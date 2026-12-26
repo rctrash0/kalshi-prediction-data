@@ -1,177 +1,293 @@
 {
-  "captured_utc": "2026-12-26T12:14:47.419728+00:00",
+  "captured_utc": "2026-12-26T13:32:04.393677+00:00",
+  "stale_obs_threshold_minutes": 90,
   "stations": {
     "KMDW": {
       "weather": {
         "station": "KMDW",
         "timezone": "America/Chicago",
         "obs_latest": {
-          "timestamp_utc": "2026-12-26T11:35:00+00:00",
-          "timestamp_local": "2026-12-26T05:35:00-06:00",
+          "timestamp_utc": "2026-12-26T13:15:00+00:00",
+          "timestamp_local": "2026-12-26T07:15:00-06:00",
           "temp_f": 37.4,
-          "text": "Cloudy"
+          "text": "Partly Cloudy",
+          "raw_metar": ""
         },
+        "obs_age_minutes": 17.1,
+        "stale_obs": false,
         "obs_since_midnight": [
           {
             "timestamp_utc": "2026-12-26T06:00:00+00:00",
             "timestamp_local": "2026-12-26T00:00:00-06:00",
             "temp_f": 35.6,
-            "text": "Mostly Clear"
+            "text": "Mostly Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T06:05:00+00:00",
             "timestamp_local": "2026-12-26T00:05:00-06:00",
             "temp_f": 35.6,
-            "text": "Mostly Clear"
+            "text": "Mostly Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T06:10:00+00:00",
             "timestamp_local": "2026-12-26T00:10:00-06:00",
             "temp_f": 35.6,
-            "text": "Mostly Clear"
+            "text": "Mostly Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T06:15:00+00:00",
             "timestamp_local": "2026-12-26T00:15:00-06:00",
             "temp_f": 35.6,
-            "text": "Mostly Clear"
+            "text": "Mostly Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T06:20:00+00:00",
             "timestamp_local": "2026-12-26T00:20:00-06:00",
             "temp_f": 35.6,
-            "text": "Mostly Clear"
+            "text": "Mostly Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T06:53:00+00:00",
             "timestamp_local": "2026-12-26T00:53:00-06:00",
             "temp_f": 36.0,
-            "text": ""
+            "text": "",
+            "raw_metar": "KMDW 260653Z 21009KT 10SM SCT140 BKN170 02/M05 A2998 RMK AO2 SLP164 T00221050 $"
           },
           {
             "timestamp_utc": "2026-12-26T07:25:00+00:00",
             "timestamp_local": "2026-12-26T01:25:00-06:00",
             "temp_f": 35.6,
-            "text": ""
+            "text": "",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T07:30:00+00:00",
             "timestamp_local": "2026-12-26T01:30:00-06:00",
             "temp_f": 35.6,
-            "text": ""
+            "text": "",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T07:35:00+00:00",
             "timestamp_local": "2026-12-26T01:35:00-06:00",
             "temp_f": 35.6,
-            "text": ""
+            "text": "",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T07:53:00+00:00",
             "timestamp_local": "2026-12-26T01:53:00-06:00",
             "temp_f": 36.0,
-            "text": ""
+            "text": "",
+            "raw_metar": "KMDW 260753Z 21008KT 10SM SCT120 BKN170 02/M05 A3000 RMK AO2 SLP168 T00221050 $"
           },
           {
             "timestamp_utc": "2026-12-26T08:00:00+00:00",
             "timestamp_local": "2026-12-26T02:00:00-06:00",
             "temp_f": 37.4,
-            "text": "Partly Cloudy"
+            "text": "Partly Cloudy",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T08:05:00+00:00",
             "timestamp_local": "2026-12-26T02:05:00-06:00",
             "temp_f": 37.4,
-            "text": "Partly Cloudy"
+            "text": "Partly Cloudy",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T08:53:00+00:00",
             "timestamp_local": "2026-12-26T02:53:00-06:00",
             "temp_f": 37.0,
-            "text": ""
+            "text": "",
+            "raw_metar": "KMDW 260853Z 22009KT 10SM FEW120 OVC170 03/M04 A3000 RMK AO2 SLP169 T00281044 53006 $"
           },
           {
             "timestamp_utc": "2026-12-26T09:00:00+00:00",
             "timestamp_local": "2026-12-26T03:00:00-06:00",
             "temp_f": 35.6,
-            "text": "Mostly Clear"
+            "text": "Mostly Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T09:05:00+00:00",
             "timestamp_local": "2026-12-26T03:05:00-06:00",
             "temp_f": 37.4,
-            "text": "Mostly Clear"
+            "text": "Mostly Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T09:10:00+00:00",
             "timestamp_local": "2026-12-26T03:10:00-06:00",
             "temp_f": 37.4,
-            "text": "Mostly Clear"
+            "text": "Mostly Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T09:15:00+00:00",
             "timestamp_local": "2026-12-26T03:15:00-06:00",
             "temp_f": 37.4,
-            "text": "Mostly Clear"
+            "text": "Mostly Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T09:55:00+00:00",
             "timestamp_local": "2026-12-26T03:55:00-06:00",
             "temp_f": 37.4,
-            "text": ""
+            "text": "",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T10:25:00+00:00",
             "timestamp_local": "2026-12-26T04:25:00-06:00",
             "temp_f": 37.4,
-            "text": ""
+            "text": "",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T10:30:00+00:00",
             "timestamp_local": "2026-12-26T04:30:00-06:00",
             "temp_f": 37.4,
-            "text": ""
+            "text": "",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T10:50:00+00:00",
             "timestamp_local": "2026-12-26T04:50:00-06:00",
             "temp_f": 37.4,
-            "text": "Cloudy"
+            "text": "Cloudy",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T10:53:00+00:00",
             "timestamp_local": "2026-12-26T04:53:00-06:00",
             "temp_f": 37.0,
-            "text": ""
+            "text": "",
+            "raw_metar": "KMDW 261053Z 22008KT 10SM OVC110 03/M04 A3002 RMK AO2 SLP177 T00281039 $"
           },
           {
             "timestamp_utc": "2026-12-26T11:25:00+00:00",
             "timestamp_local": "2026-12-26T05:25:00-06:00",
             "temp_f": 37.4,
-            "text": "Cloudy"
+            "text": "Cloudy",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T11:30:00+00:00",
             "timestamp_local": "2026-12-26T05:30:00-06:00",
             "temp_f": 37.4,
-            "text": "Cloudy"
+            "text": "Cloudy",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T11:35:00+00:00",
             "timestamp_local": "2026-12-26T05:35:00-06:00",
             "temp_f": 37.4,
-            "text": "Cloudy"
+            "text": "Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T11:53:00+00:00",
+            "timestamp_local": "2026-12-26T05:53:00-06:00",
+            "temp_f": 37.9,
+            "text": "",
+            "raw_metar": "KMDW 261153Z 23007KT 10SM OVC100 03/M04 A3005 RMK AO2 SLP186 T00331039 10033 20022 53016 $"
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:00:00+00:00",
+            "timestamp_local": "2026-12-26T06:00:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:05:00+00:00",
+            "timestamp_local": "2026-12-26T06:05:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:25:00+00:00",
+            "timestamp_local": "2026-12-26T06:25:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:30:00+00:00",
+            "timestamp_local": "2026-12-26T06:30:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:35:00+00:00",
+            "timestamp_local": "2026-12-26T06:35:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:40:00+00:00",
+            "timestamp_local": "2026-12-26T06:40:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:45:00+00:00",
+            "timestamp_local": "2026-12-26T06:45:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:50:00+00:00",
+            "timestamp_local": "2026-12-26T06:50:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:55:00+00:00",
+            "timestamp_local": "2026-12-26T06:55:00-06:00",
+            "temp_f": 37.4,
+            "text": "Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T13:05:00+00:00",
+            "timestamp_local": "2026-12-26T07:05:00-06:00",
+            "temp_f": 37.4,
+            "text": "Mostly Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T13:10:00+00:00",
+            "timestamp_local": "2026-12-26T07:10:00-06:00",
+            "temp_f": 37.4,
+            "text": "Mostly Cloudy",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T13:15:00+00:00",
+            "timestamp_local": "2026-12-26T07:15:00-06:00",
+            "temp_f": 37.4,
+            "text": "Partly Cloudy",
+            "raw_metar": ""
           }
         ],
-        "running_max_f": 37.4,
-        "running_max_time_local": "2026-12-26 05:35 AM CST",
+        "running_max_f": 37.9,
+        "running_max_time_local": "2026-12-26 05:53 AM CST",
+        "obs_6h_or_24h_max_source": null,
+        "obs_6h_or_24h_max_f": null,
         "hourly": [
-          {
-            "start": "2026-12-26T05:00:00-06:00",
-            "temp_f": 37,
-            "sky": "Cloudy",
-            "wind": "10 mph"
-          },
           {
             "start": "2026-12-26T06:00:00-06:00",
             "temp_f": 36,
@@ -381,6 +497,12 @@
             "temp_f": 43,
             "sky": "Sunny",
             "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T17:00:00-06:00",
+            "temp_f": 40,
+            "sky": "Sunny",
+            "wind": "5 mph"
           }
         ],
         "forecast_max_f": 44,
@@ -392,11 +514,16 @@
           "ticker": "KXHIGHCHI-26DEC26-T48",
           "title": "49\u00b0 or above",
           "last_price": "0.0100",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Chicago (CLIMDW) for Dec 26, 2026, is greater than 48\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
             "yes_bid": null,
             "yes_bid_sz": 0.0,
+            "no_ask_depth": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 1182.55,
+            "no_bid_sz_at_ask": 1600.55,
+            "yes_ask_depth": 1600.55,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -406,11 +533,16 @@
           "ticker": "KXHIGHCHI-26DEC26-T41",
           "title": "40\u00b0 or below",
           "last_price": "0.0100",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Chicago (CLIMDW) for Dec 26, 2026, is less than 41\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
             "yes_bid": null,
             "yes_bid_sz": 0.0,
+            "no_ask_depth": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 515.96,
+            "no_bid_sz_at_ask": 683.95,
+            "yes_ask_depth": 683.95,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -419,57 +551,77 @@
         {
           "ticker": "KXHIGHCHI-26DEC26-B47.5",
           "title": "47\u00b0 to 48\u00b0",
-          "last_price": "0.0900",
+          "last_price": "0.1000",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Chicago (CLIMDW) for Dec 26, 2026, is between 47-48\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.08,
-            "yes_bid_sz": 14.0,
+            "yes_bid": 0.09,
+            "yes_bid_sz": 108.71,
+            "no_ask_depth": 108.71,
             "yes_ask": 0.1,
-            "no_bid_sz_at_ask": 49.0,
-            "yes_spread": 0.02,
+            "no_bid_sz_at_ask": 180.04,
+            "yes_ask_depth": 180.04,
+            "yes_spread": 0.01,
             "no_bid": 0.9,
-            "no_ask": 0.92
+            "no_ask": 0.91
           }
         },
         {
           "ticker": "KXHIGHCHI-26DEC26-B45.5",
           "title": "45\u00b0 to 46\u00b0",
-          "last_price": "0.4800",
+          "last_price": "0.4400",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Chicago (CLIMDW) for Dec 26, 2026, is between 45-46\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.48,
-            "yes_bid_sz": 11.0,
-            "yes_ask": 0.49,
+            "yes_bid": 0.41,
+            "yes_bid_sz": 104.0,
+            "no_ask_depth": 104.0,
+            "yes_ask": 0.42,
             "no_bid_sz_at_ask": 29.0,
+            "yes_ask_depth": 29.0,
             "yes_spread": 0.01,
-            "no_bid": 0.51,
-            "no_ask": 0.52
+            "no_bid": 0.58,
+            "no_ask": 0.59
           }
         },
         {
           "ticker": "KXHIGHCHI-26DEC26-B43.5",
           "title": "43\u00b0 to 44\u00b0",
-          "last_price": "0.3400",
+          "last_price": "0.4600",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Chicago (CLIMDW) for Dec 26, 2026, is between 43-44\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.33,
-            "yes_bid_sz": 10.0,
-            "yes_ask": 0.34,
-            "no_bid_sz_at_ask": 20.9,
+            "yes_bid": 0.44,
+            "yes_bid_sz": 2.0,
+            "no_ask_depth": 2.0,
+            "yes_ask": 0.45,
+            "no_bid_sz_at_ask": 1.0,
+            "yes_ask_depth": 1.0,
             "yes_spread": 0.01,
-            "no_bid": 0.66,
-            "no_ask": 0.67
+            "no_bid": 0.55,
+            "no_ask": 0.56
           }
         },
         {
           "ticker": "KXHIGHCHI-26DEC26-B41.5",
           "title": "41\u00b0 to 42\u00b0",
-          "last_price": "0.1400",
+          "last_price": "0.0900",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Chicago (CLIMDW) for Dec 26, 2026, is between 41-42\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.07,
-            "yes_bid_sz": 0.01,
-            "yes_ask": 0.09,
-            "no_bid_sz_at_ask": 1.0,
-            "yes_spread": 0.02,
-            "no_bid": 0.91,
-            "no_ask": 0.93
+            "yes_bid": 0.06,
+            "yes_bid_sz": 13.01,
+            "no_ask_depth": 13.01,
+            "yes_ask": 0.07,
+            "no_bid_sz_at_ask": 28.0,
+            "yes_ask_depth": 28.0,
+            "yes_spread": 0.01,
+            "no_bid": 0.93,
+            "no_ask": 0.94
           }
         }
       ]
@@ -479,70 +631,133 @@
         "station": "KAUS",
         "timezone": "America/Chicago",
         "obs_latest": {
-          "timestamp_utc": "2026-12-26T08:53:00+00:00",
-          "timestamp_local": "2026-12-26T02:53:00-06:00",
-          "temp_f": 37.0,
-          "text": ""
+          "timestamp_utc": "2026-12-26T13:15:00+00:00",
+          "timestamp_local": "2026-12-26T07:15:00-06:00",
+          "temp_f": 39.2,
+          "text": "Clear",
+          "raw_metar": ""
         },
+        "obs_age_minutes": 17.1,
+        "stale_obs": false,
         "obs_since_midnight": [
           {
             "timestamp_utc": "2026-12-26T06:20:00+00:00",
             "timestamp_local": "2026-12-26T00:20:00-06:00",
             "temp_f": 42.8,
-            "text": "Clear"
+            "text": "Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T06:53:00+00:00",
             "timestamp_local": "2026-12-26T00:53:00-06:00",
             "temp_f": 42.1,
-            "text": ""
+            "text": "",
+            "raw_metar": "KAUS 260653Z 19006KT 10SM CLR 06/03 A3021 RMK AO2 SLP233 T00560033"
           },
           {
             "timestamp_utc": "2026-12-26T07:25:00+00:00",
             "timestamp_local": "2026-12-26T01:25:00-06:00",
             "temp_f": 39.2,
-            "text": "Clear"
+            "text": "Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T07:30:00+00:00",
             "timestamp_local": "2026-12-26T01:30:00-06:00",
             "temp_f": 39.2,
-            "text": "Clear"
+            "text": "Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T07:35:00+00:00",
             "timestamp_local": "2026-12-26T01:35:00-06:00",
             "temp_f": 39.2,
-            "text": "Clear"
+            "text": "Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T08:00:00+00:00",
             "timestamp_local": "2026-12-26T02:00:00-06:00",
             "temp_f": 39.2,
-            "text": "Clear"
+            "text": "Clear",
+            "raw_metar": ""
           },
           {
             "timestamp_utc": "2026-12-26T08:53:00+00:00",
             "timestamp_local": "2026-12-26T02:53:00-06:00",
             "temp_f": 37.0,
-            "text": ""
+            "text": "",
+            "raw_metar": "KAUS 260853Z 00000KT 10SM CLR 03/02 A3020 RMK AO2 SLP228 T00280022 56013"
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:00:00+00:00",
+            "timestamp_local": "2026-12-26T06:00:00-06:00",
+            "temp_f": 33.8,
+            "text": "Clear",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:05:00+00:00",
+            "timestamp_local": "2026-12-26T06:05:00-06:00",
+            "temp_f": 35.6,
+            "text": "Clear",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:10:00+00:00",
+            "timestamp_local": "2026-12-26T06:10:00-06:00",
+            "temp_f": 33.8,
+            "text": "Clear",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:30:00+00:00",
+            "timestamp_local": "2026-12-26T06:30:00-06:00",
+            "temp_f": 35.6,
+            "text": "Clear",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:35:00+00:00",
+            "timestamp_local": "2026-12-26T06:35:00-06:00",
+            "temp_f": 35.6,
+            "text": "Clear",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:50:00+00:00",
+            "timestamp_local": "2026-12-26T06:50:00-06:00",
+            "temp_f": 35.6,
+            "text": "Clear",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T12:55:00+00:00",
+            "timestamp_local": "2026-12-26T06:55:00-06:00",
+            "temp_f": 37.4,
+            "text": "Clear",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T13:10:00+00:00",
+            "timestamp_local": "2026-12-26T07:10:00-06:00",
+            "temp_f": 39.2,
+            "text": "Clear",
+            "raw_metar": ""
+          },
+          {
+            "timestamp_utc": "2026-12-26T13:15:00+00:00",
+            "timestamp_local": "2026-12-26T07:15:00-06:00",
+            "temp_f": 39.2,
+            "text": "Clear",
+            "raw_metar": ""
           }
         ],
         "running_max_f": 42.8,
         "running_max_time_local": "2026-12-26 12:20 AM CST",
+        "obs_6h_or_24h_max_source": null,
+        "obs_6h_or_24h_max_f": null,
         "hourly": [
-          {
-            "start": "2026-12-26T05:00:00-06:00",
-            "temp_f": 42,
-            "sky": "Mostly Clear",
-            "wind": "5 mph"
-          },
-          {
-            "start": "2026-12-26T06:00:00-06:00",
-            "temp_f": 44,
-            "sky": "Sunny",
-            "wind": "5 mph"
-          },
           {
             "start": "2026-12-26T07:00:00-06:00",
             "temp_f": 44,
@@ -746,6 +961,18 @@
             "temp_f": 62,
             "sky": "Sunny",
             "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T17:00:00-06:00",
+            "temp_f": 59,
+            "sky": "Sunny",
+            "wind": "5 mph"
+          },
+          {
+            "start": "2026-12-27T18:00:00-06:00",
+            "temp_f": 57,
+            "sky": "Clear",
+            "wind": "0 mph"
           }
         ],
         "forecast_max_f": 74,
@@ -757,11 +984,16 @@
           "ticker": "KXHIGHAUS-26DEC26-T78",
           "title": "79\u00b0 or above",
           "last_price": "0.0000",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Austin (CLIAUS) for Dec 26, 2026, is greater than 78\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
             "yes_bid": null,
             "yes_bid_sz": 0.0,
+            "no_ask_depth": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 1051.25,
+            "no_bid_sz_at_ask": 1029.25,
+            "yes_ask_depth": 1029.25,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -771,11 +1003,16 @@
           "ticker": "KXHIGHAUS-26DEC26-T71",
           "title": "70\u00b0 or below",
           "last_price": "0.0100",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Austin (CLIAUS) for Dec 26, 2026, is less than 71\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
             "yes_bid": null,
             "yes_bid_sz": 0.0,
+            "no_ask_depth": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 502.74,
+            "no_bid_sz_at_ask": 374.29,
+            "yes_ask_depth": 374.29,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -784,57 +1021,77 @@
         {
           "ticker": "KXHIGHAUS-26DEC26-B77.5",
           "title": "77\u00b0 to 78\u00b0",
-          "last_price": "0.1100",
+          "last_price": "0.1300",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Austin (CLIAUS) for Dec 26, 2026, is between 77-78\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.11,
-            "yes_bid_sz": 262.0,
-            "yes_ask": 0.12,
-            "no_bid_sz_at_ask": 5.17,
+            "yes_bid": 0.12,
+            "yes_bid_sz": 208.0,
+            "no_ask_depth": 208.0,
+            "yes_ask": 0.13,
+            "no_bid_sz_at_ask": 14.67,
+            "yes_ask_depth": 14.67,
             "yes_spread": 0.01,
-            "no_bid": 0.88,
-            "no_ask": 0.89
+            "no_bid": 0.87,
+            "no_ask": 0.88
           }
         },
         {
           "ticker": "KXHIGHAUS-26DEC26-B75.5",
           "title": "75\u00b0 to 76\u00b0",
-          "last_price": "0.6500",
+          "last_price": "0.6400",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Austin (CLIAUS) for Dec 26, 2026, is between 75-76\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.63,
-            "yes_bid_sz": 81.0,
-            "yes_ask": 0.64,
-            "no_bid_sz_at_ask": 31.0,
+            "yes_bid": 0.64,
+            "yes_bid_sz": 262.37,
+            "no_ask_depth": 262.37,
+            "yes_ask": 0.65,
+            "no_bid_sz_at_ask": 332.34,
+            "yes_ask_depth": 332.34,
             "yes_spread": 0.01,
-            "no_bid": 0.36,
-            "no_ask": 0.37
+            "no_bid": 0.35,
+            "no_ask": 0.36
           }
         },
         {
           "ticker": "KXHIGHAUS-26DEC26-B73.5",
           "title": "73\u00b0 to 74\u00b0",
-          "last_price": "0.1800",
+          "last_price": "0.2300",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Austin (CLIAUS) for Dec 26, 2026, is between 73-74\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.19,
-            "yes_bid_sz": 10.0,
-            "yes_ask": 0.21,
-            "no_bid_sz_at_ask": 104.53,
-            "yes_spread": 0.02,
-            "no_bid": 0.79,
-            "no_ask": 0.81
+            "yes_bid": 0.22,
+            "yes_bid_sz": 29.0,
+            "no_ask_depth": 29.0,
+            "yes_ask": 0.23,
+            "no_bid_sz_at_ask": 1.0,
+            "yes_ask_depth": 1.0,
+            "yes_spread": 0.01,
+            "no_bid": 0.77,
+            "no_ask": 0.78
           }
         },
         {
           "ticker": "KXHIGHAUS-26DEC26-B71.5",
           "title": "71\u00b0 to 72\u00b0",
-          "last_price": "0.0500",
+          "last_price": "0.0200",
+          "close_time": "2026-12-27T05:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at Austin (CLIAUS) for Dec 26, 2026, is between 71-72\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.04,
-            "yes_bid_sz": 264.78,
-            "yes_ask": 0.05,
-            "no_bid_sz_at_ask": 170.12,
+            "yes_bid": 0.01,
+            "yes_bid_sz": 642.01,
+            "no_ask_depth": 642.01,
+            "yes_ask": 0.02,
+            "no_bid_sz_at_ask": 253.0,
+            "yes_ask_depth": 253.0,
             "yes_spread": 0.01,
-            "no_bid": 0.95,
-            "no_ask": 0.96
+            "no_bid": 0.98,
+            "no_ask": 0.99
           }
         }
       ]
@@ -844,52 +1101,63 @@
         "station": "KNYC",
         "timezone": "America/New_York",
         "obs_latest": {
-          "timestamp_utc": "2026-12-26T10:51:00+00:00",
-          "timestamp_local": "2026-12-26T05:51:00-05:00",
+          "timestamp_utc": "2026-12-26T11:51:00+00:00",
+          "timestamp_local": "2026-12-26T06:51:00-05:00",
           "temp_f": 34.0,
-          "text": ""
+          "text": "",
+          "raw_metar": "KNYC 261151Z AUTO 10SM CLR 01/M08 A3033 RMK AO2 SLP265 T00111083 10017 20011 53017"
         },
+        "obs_age_minutes": 101.1,
+        "stale_obs": true,
         "obs_since_midnight": [
           {
             "timestamp_utc": "2026-12-26T05:51:00+00:00",
             "timestamp_local": "2026-12-26T00:51:00-05:00",
             "temp_f": 35.1,
-            "text": ""
+            "text": "",
+            "raw_metar": "KNYC 260551Z AUTO VRB05G16KT 10SM CLR 02/M08 A3023 RMK AO2 SLP230 T00171078 10028 20017 51024"
           },
           {
             "timestamp_utc": "2026-12-26T06:51:00+00:00",
             "timestamp_local": "2026-12-26T01:51:00-05:00",
             "temp_f": 35.1,
-            "text": ""
+            "text": "",
+            "raw_metar": "KNYC 260651Z AUTO 10SM CLR 02/M08 A3026 RMK AO2 SLP238 T00171078"
           },
           {
             "timestamp_utc": "2026-12-26T07:51:00+00:00",
             "timestamp_local": "2026-12-26T02:51:00-05:00",
             "temp_f": 35.1,
-            "text": ""
+            "text": "",
+            "raw_metar": "KNYC 260751Z AUTO 25007KT 10SM CLR 02/M08 A3027 RMK AO2 SLP245 T00171078"
           },
           {
             "timestamp_utc": "2026-12-26T08:51:00+00:00",
             "timestamp_local": "2026-12-26T03:51:00-05:00",
             "temp_f": 34.0,
-            "text": ""
+            "text": "",
+            "raw_metar": "KNYC 260851Z AUTO 10SM CLR 01/M08 A3028 RMK AO2 SLP248 T00111083 51016"
           },
           {
             "timestamp_utc": "2026-12-26T10:51:00+00:00",
             "timestamp_local": "2026-12-26T05:51:00-05:00",
             "temp_f": 34.0,
-            "text": ""
+            "text": "",
+            "raw_metar": "KNYC 261051Z AUTO VRB06G17KT 10SM CLR 01/M08 A3032 RMK AO2 SLP260 T00111083"
+          },
+          {
+            "timestamp_utc": "2026-12-26T11:51:00+00:00",
+            "timestamp_local": "2026-12-26T06:51:00-05:00",
+            "temp_f": 34.0,
+            "text": "",
+            "raw_metar": "KNYC 261151Z AUTO 10SM CLR 01/M08 A3033 RMK AO2 SLP265 T00111083 10017 20011 53017"
           }
         ],
         "running_max_f": 35.1,
         "running_max_time_local": "2026-12-26 02:51 AM EST",
+        "obs_6h_or_24h_max_source": null,
+        "obs_6h_or_24h_max_f": null,
         "hourly": [
-          {
-            "start": "2026-12-26T06:00:00-05:00",
-            "temp_f": 34,
-            "sky": "Sunny",
-            "wind": "7 mph"
-          },
           {
             "start": "2026-12-26T07:00:00-05:00",
             "temp_f": 34,
@@ -1099,6 +1367,12 @@
             "temp_f": 46,
             "sky": "Cloudy",
             "wind": "0 mph"
+          },
+          {
+            "start": "2026-12-27T18:00:00-05:00",
+            "temp_f": 46,
+            "sky": "Cloudy",
+            "wind": "1 mph"
           }
         ],
         "forecast_max_f": 45,
@@ -1110,11 +1384,16 @@
           "ticker": "KXHIGHNY-26DEC26-T51",
           "title": "52\u00b0 or above",
           "last_price": "0.0100",
+          "close_time": "2026-12-27T04:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 26, 2026, is greater than 51\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
             "yes_bid": null,
             "yes_bid_sz": 0.0,
+            "no_ask_depth": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 4469.05,
+            "no_bid_sz_at_ask": 4469.13,
+            "yes_ask_depth": 4469.13,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -1124,11 +1403,16 @@
           "ticker": "KXHIGHNY-26DEC26-T44",
           "title": "43\u00b0 or below",
           "last_price": "0.0100",
+          "close_time": "2026-12-27T04:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 26, 2026, is less than 44\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
             "yes_bid": null,
             "yes_bid_sz": 0.0,
+            "no_ask_depth": 0.0,
             "yes_ask": 0.01,
-            "no_bid_sz_at_ask": 656.0,
+            "no_bid_sz_at_ask": 666.08,
+            "yes_ask_depth": 666.08,
             "yes_spread": null,
             "no_bid": 0.99,
             "no_ask": null
@@ -1137,12 +1421,17 @@
         {
           "ticker": "KXHIGHNY-26DEC26-B50.5",
           "title": "50\u00b0 to 51\u00b0",
-          "last_price": "0.0100",
+          "last_price": "0.0200",
+          "close_time": "2026-12-27T04:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 26, 2026, is between 50-51\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
             "yes_bid": 0.01,
-            "yes_bid_sz": 405.8,
+            "yes_bid_sz": 151.38,
+            "no_ask_depth": 151.38,
             "yes_ask": 0.02,
-            "no_bid_sz_at_ask": 483.42,
+            "no_bid_sz_at_ask": 538.0,
+            "yes_ask_depth": 538.0,
             "yes_spread": 0.01,
             "no_bid": 0.98,
             "no_ask": 0.99
@@ -1151,43 +1440,58 @@
         {
           "ticker": "KXHIGHNY-26DEC26-B48.5",
           "title": "48\u00b0 to 49\u00b0",
-          "last_price": "0.1800",
+          "last_price": "0.1100",
+          "close_time": "2026-12-27T04:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 26, 2026, is between 48-49\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.17,
-            "yes_bid_sz": 54.36,
-            "yes_ask": 0.18,
-            "no_bid_sz_at_ask": 7.0,
+            "yes_bid": 0.11,
+            "yes_bid_sz": 8.0,
+            "no_ask_depth": 8.0,
+            "yes_ask": 0.12,
+            "no_bid_sz_at_ask": 163.41,
+            "yes_ask_depth": 163.41,
             "yes_spread": 0.01,
-            "no_bid": 0.82,
-            "no_ask": 0.83
+            "no_bid": 0.88,
+            "no_ask": 0.89
           }
         },
         {
           "ticker": "KXHIGHNY-26DEC26-B46.5",
           "title": "46\u00b0 to 47\u00b0",
-          "last_price": "0.6900",
+          "last_price": "0.7000",
+          "close_time": "2026-12-27T04:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 26, 2026, is between 46-47\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.68,
-            "yes_bid_sz": 8.0,
-            "yes_ask": 0.69,
-            "no_bid_sz_at_ask": 1.0,
+            "yes_bid": 0.69,
+            "yes_bid_sz": 13.0,
+            "no_ask_depth": 13.0,
+            "yes_ask": 0.7,
+            "no_bid_sz_at_ask": 4.01,
+            "yes_ask_depth": 4.01,
             "yes_spread": 0.01,
-            "no_bid": 0.31,
-            "no_ask": 0.32
+            "no_bid": 0.3,
+            "no_ask": 0.31
           }
         },
         {
           "ticker": "KXHIGHNY-26DEC26-B44.5",
           "title": "44\u00b0 to 45\u00b0",
-          "last_price": "0.1200",
+          "last_price": "0.1900",
+          "close_time": "2026-12-27T04:59:00Z",
+          "expiration_time": null,
+          "rules_primary": "If the maximum temperature recorded at New York City (CLINYC) for Dec 26, 2026, is between 44-45\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
           "book": {
-            "yes_bid": 0.12,
-            "yes_bid_sz": 43.0,
-            "yes_ask": 0.13,
-            "no_bid_sz_at_ask": 20.0,
-            "yes_spread": 0.01,
-            "no_bid": 0.87,
-            "no_ask": 0.88
+            "yes_bid": 0.16,
+            "yes_bid_sz": 34.0,
+            "no_ask_depth": 34.0,
+            "yes_ask": 0.18,
+            "no_bid_sz_at_ask": 1.0,
+            "yes_ask_depth": 1.0,
+            "yes_spread": 0.02,
+            "no_bid": 0.82,
+            "no_ask": 0.84
           }
         }
       ]
@@ -1195,6 +1499,7 @@
   },
   "cli_reports": {
     "KMDW": {
+      "key": "MDW|DECEMBER 25 2026|FINAL",
       "issued_by": "MDW",
       "issuance_time": "2026-12-26T06:33:00+00:00",
       "summary_date": "DECEMBER 25 2026",
@@ -1204,6 +1509,7 @@
       "is_preliminary": false
     },
     "KAUS": {
+      "key": "AUS|DECEMBER 25 2026|FINAL",
       "issued_by": "AUS",
       "issuance_time": "2026-12-26T07:23:00+00:00",
       "summary_date": "DECEMBER 25 2026",
@@ -1213,6 +1519,7 @@
       "is_preliminary": false
     },
     "KNYC": {
+      "key": "NYC|DECEMBER 25 2026|FINAL",
       "issued_by": "NYC",
       "issuance_time": "2026-12-26T06:47:00+00:00",
       "summary_date": "DECEMBER 25 2026",
@@ -1221,5 +1528,173 @@
       "product_url": "https://api.weather.gov/products/34b3ef77-fd9f-4a18-8a5e-38b6b11422a4",
       "is_preliminary": false
     }
+  },
+  "cli_history": {
+    "KMDW": [
+      {
+        "key": "MDW|DECEMBER 25 2026|FINAL",
+        "issued_by": "MDW",
+        "issuance_time": "2026-12-26T06:33:00+00:00",
+        "summary_date": "DECEMBER 25 2026",
+        "max_temp_f": 36,
+        "max_time_local": "11:59 PM",
+        "product_url": "https://api.weather.gov/products/2b234978-1034-47a5-901a-3ce7a6896013",
+        "is_preliminary": false
+      },
+      {
+        "key": "MDW|DECEMBER 25 2026|PRELIM",
+        "issued_by": "MDW",
+        "issuance_time": "2026-12-25T22:33:00+00:00",
+        "summary_date": "DECEMBER 25 2026",
+        "max_temp_f": 35,
+        "max_time_local": "3:38 PM",
+        "product_url": "https://api.weather.gov/products/acd748bf-8b0e-477d-90d5-6eddebea541c",
+        "is_preliminary": true
+      },
+      {
+        "key": "MDW|DECEMBER 24 2026|FINAL",
+        "issued_by": "MDW",
+        "issuance_time": "2026-12-25T06:47:00+00:00",
+        "summary_date": "DECEMBER 24 2026",
+        "max_temp_f": 27,
+        "max_time_local": "12:21 AM",
+        "product_url": "https://api.weather.gov/products/8975d081-6c39-490b-bebd-64206683e615",
+        "is_preliminary": false
+      },
+      {
+        "key": "MDW|DECEMBER 24 2026|PRELIM",
+        "issued_by": "MDW",
+        "issuance_time": "2026-12-24T22:42:00+00:00",
+        "summary_date": "DECEMBER 24 2026",
+        "max_temp_f": 27,
+        "max_time_local": "12:21 AM",
+        "product_url": "https://api.weather.gov/products/eb579cca-341f-4fbd-874d-b3da4caac261",
+        "is_preliminary": true
+      },
+      {
+        "key": "MDW|DECEMBER 23 2026|FINAL",
+        "issued_by": "MDW",
+        "issuance_time": "2026-12-24T06:34:00+00:00",
+        "summary_date": "DECEMBER 23 2026",
+        "max_temp_f": 58,
+        "max_time_local": "4:02 PM",
+        "product_url": "https://api.weather.gov/products/dcfa7c69-b5b0-43e0-85ab-efd4909b85f3",
+        "is_preliminary": false
+      },
+      {
+        "key": "MDW|DECEMBER 23 2026|PRELIM",
+        "issued_by": "MDW",
+        "issuance_time": "2026-12-23T22:45:00+00:00",
+        "summary_date": "DECEMBER 23 2026",
+        "max_temp_f": 58,
+        "max_time_local": "3:59 PM",
+        "product_url": "https://api.weather.gov/products/b321ecf3-f2a6-4c0d-b8fb-0cb236392b40",
+        "is_preliminary": true
+      }
+    ],
+    "KAUS": [
+      {
+        "key": "AUS|DECEMBER 25 2026|FINAL",
+        "issued_by": "AUS",
+        "issuance_time": "2026-12-26T07:23:00+00:00",
+        "summary_date": "DECEMBER 25 2026",
+        "max_temp_f": 64,
+        "max_time_local": "3:07 PM",
+        "product_url": "https://api.weather.gov/products/714c8219-79c8-43b7-8de3-66f6fa4c1fcf",
+        "is_preliminary": false
+      },
+      {
+        "key": "AUS|DECEMBER 25 2026|PRELIM",
+        "issued_by": "AUS",
+        "issuance_time": "2026-12-25T13:30:00+00:00",
+        "summary_date": "DECEMBER 25 2026",
+        "max_temp_f": 29,
+        "max_time_local": "2:51 AM",
+        "product_url": "https://api.weather.gov/products/f1cf7521-2a95-40bb-b34f-b3049f339b55",
+        "is_preliminary": true
+      },
+      {
+        "key": "AUS|DECEMBER 24 2026|FINAL",
+        "issued_by": "AUS",
+        "issuance_time": "2026-12-25T07:37:00+00:00",
+        "summary_date": "DECEMBER 24 2026",
+        "max_temp_f": 55,
+        "max_time_local": "3:32 PM",
+        "product_url": "https://api.weather.gov/products/65d27ec7-dd71-4d06-9669-f75e79f76154",
+        "is_preliminary": false
+      },
+      {
+        "key": "AUS|DECEMBER 24 2026|PRELIM",
+        "issued_by": "AUS",
+        "issuance_time": "2026-12-24T23:47:00+00:00",
+        "summary_date": "DECEMBER 24 2026",
+        "max_temp_f": 55,
+        "max_time_local": "3:32 PM",
+        "product_url": "https://api.weather.gov/products/771e6599-e746-4e6c-a46e-fd9858fc86bc",
+        "is_preliminary": true
+      }
+    ],
+    "KNYC": [
+      {
+        "key": "NYC|DECEMBER 25 2026|FINAL",
+        "issued_by": "NYC",
+        "issuance_time": "2026-12-26T06:47:00+00:00",
+        "summary_date": "DECEMBER 25 2026",
+        "max_temp_f": 55,
+        "max_time_local": "1200 AM",
+        "product_url": "https://api.weather.gov/products/34b3ef77-fd9f-4a18-8a5e-38b6b11422a4",
+        "is_preliminary": false
+      },
+      {
+        "key": "NYC|DECEMBER 25 2026|PRELIM",
+        "issued_by": "NYC",
+        "issuance_time": "2026-12-25T21:40:00+00:00",
+        "summary_date": "DECEMBER 25 2026",
+        "max_temp_f": 55,
+        "max_time_local": "1200 AM",
+        "product_url": "https://api.weather.gov/products/506be397-3373-447f-881c-c5cd34201508",
+        "is_preliminary": true
+      },
+      {
+        "key": "NYC|DECEMBER 24 2026|FINAL",
+        "issued_by": "NYC",
+        "issuance_time": "2026-12-25T06:23:00+00:00",
+        "summary_date": "DECEMBER 24 2026",
+        "max_temp_f": 65,
+        "max_time_local": "232 PM",
+        "product_url": "https://api.weather.gov/products/0cff1f62-9cc0-4fdc-a413-fd7a5aeb0456",
+        "is_preliminary": false
+      },
+      {
+        "key": "NYC|DECEMBER 24 2026|PRELIM",
+        "issued_by": "NYC",
+        "issuance_time": "2026-12-24T21:43:00+00:00",
+        "summary_date": "DECEMBER 24 2026",
+        "max_temp_f": 65,
+        "max_time_local": "232 PM",
+        "product_url": "https://api.weather.gov/products/e629e0d8-c332-4bdb-b98c-246670539487",
+        "is_preliminary": true
+      },
+      {
+        "key": "NYC|DECEMBER 23 2026|FINAL",
+        "issued_by": "NYC",
+        "issuance_time": "2026-12-24T06:44:00+00:00",
+        "summary_date": "DECEMBER 23 2026",
+        "max_temp_f": 62,
+        "max_time_local": "1159 PM",
+        "product_url": "https://api.weather.gov/products/ecdd690b-abc0-4265-936f-67d52bccadd6",
+        "is_preliminary": false
+      },
+      {
+        "key": "NYC|DECEMBER 23 2026|PRELIM",
+        "issued_by": "NYC",
+        "issuance_time": "2026-12-23T21:38:00+00:00",
+        "summary_date": "DECEMBER 23 2026",
+        "max_temp_f": 62,
+        "max_time_local": "154 PM",
+        "product_url": "https://api.weather.gov/products/58e570a1-f590-452b-bdec-d7effe232d37",
+        "is_preliminary": true
+      }
+    ]
   }
 }
